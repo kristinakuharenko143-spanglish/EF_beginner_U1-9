@@ -1,0 +1,3030 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English File Beginner • Revision Hub (Units 1A–9B)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #FAF6F2;
+      --bg-sand: #F3ECE4;
+      --bg-card: #FFFDFB;
+      --border-soft: #E8DCD3;
+      --border-strong: #D9C8BC;
+
+      --pink-primary: #E6AEB8;
+      --pink-hover: #D48C99;
+      --pink-soft: #F9ECEE;
+      --pink-tint: #FDF6F7;
+
+      --brown-dark: #4A352D;
+      --brown-mid: #6E5247;
+      --brown-latte: #8C6A5D;
+
+      --success-text: #4D745B;
+      --success-bg: #EDF5F0;
+      --success-border: #C4DEC9;
+
+      --error-text: #B25353;
+      --error-bg: #FDF0F0;
+      --error-border: #EBC5C5;
+
+      --shadow-sm: 0 4px 14px rgba(74, 53, 45, 0.05);
+      --shadow-md: 0 10px 28px rgba(74, 53, 45, 0.08);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --radius-pill: 999px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--brown-dark);
+      line-height: 1.55;
+      min-height: 100vh;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .font-serif {
+      font-family: 'Lora', Georgia, serif;
+    }
+
+    /* Top Header */
+    .app-header {
+      background: rgba(255, 253, 251, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-soft);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #F9ECEE 0%, #E6AEB8 100%);
+      border: 1px solid #DF9CA8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      box-shadow: var(--shadow-sm);
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--brown-dark);
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 0.82rem;
+      color: var(--brown-latte);
+      font-weight: 600;
+    }
+
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Buttons */
+    .btn {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      font-size: 0.92rem;
+      border: 1px solid transparent;
+      border-radius: var(--radius-pill);
+      padding: 9px 18px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      text-decoration: none;
+      user-select: none;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background-color: var(--pink-primary);
+      color: var(--brown-dark);
+      border-color: #DC9AA6;
+      box-shadow: 0 3px 10px rgba(212, 140, 153, 0.25);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--pink-hover);
+      color: #FFFDFB;
+    }
+
+    .btn-soft {
+      background-color: var(--pink-soft);
+      color: var(--brown-dark);
+      border-color: #EBD3D8;
+    }
+
+    .btn-soft:hover {
+      background-color: #F2DCE0;
+    }
+
+    .btn-outline {
+      background-color: var(--bg-card);
+      color: var(--brown-mid);
+      border-color: var(--border-strong);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--bg-sand);
+      color: var(--brown-dark);
+    }
+
+    .btn-sm {
+      padding: 6px 13px;
+      font-size: 0.84rem;
+    }
+
+    .speed-toggle {
+      background: var(--bg-sand);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-pill);
+      padding: 4px;
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .speed-opt {
+      border: none;
+      background: transparent;
+      color: var(--brown-mid);
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 5px 10px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .speed-opt.active {
+      background: var(--bg-card);
+      color: var(--brown-dark);
+      box-shadow: 0 2px 6px rgba(74, 53, 45, 0.08);
+    }
+
+    /* Main Layout */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 26px 20px 64px;
+    }
+
+    /* Welcome & Guide Card */
+    .hero-card {
+      background: linear-gradient(135deg, #FFFDFB 0%, #F9ECEE 100%);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 26px;
+    }
+
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-card);
+      border: 1px solid #E8CBD1;
+      color: var(--brown-mid);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 5px 13px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 10px;
+    }
+
+    .hero-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--brown-dark);
+      margin-bottom: 8px;
+      line-height: 1.25;
+    }
+
+    .hero-desc {
+      color: var(--brown-mid);
+      font-size: 0.98rem;
+      max-width: 680px;
+    }
+
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .guide-step {
+      background: rgba(255, 253, 251, 0.88);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+    .guide-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--pink-primary);
+      color: var(--brown-dark);
+      font-weight: 800;
+      font-size: 0.82rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .guide-text {
+      font-size: 0.88rem;
+      color: var(--brown-mid);
+      line-height: 1.45;
+    }
+
+    .guide-text strong {
+      color: var(--brown-dark);
+    }
+
+    /* Overall Progress Box */
+    .overall-progress-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      margin-bottom: 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .progress-info {
+      flex: 1;
+      min-width: 240px;
+    }
+
+    .progress-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    .progress-bar-track {
+      width: 100%;
+      height: 11px;
+      background: var(--bg-sand);
+      border-radius: var(--radius-pill);
+      overflow: hidden;
+      border: 1px solid var(--border-soft);
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #E6AEB8 0%, #C98290 100%);
+      border-radius: var(--radius-pill);
+      transition: width 0.4s ease;
+    }
+
+    /* Module Grid */
+    .section-heading-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .section-heading {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--brown-dark);
+    }
+
+    .modules-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 18px;
+    }
+
+    .module-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      cursor: pointer;
+    }
+
+    .module-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--pink-primary);
+    }
+
+    .module-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .mod-num-badge {
+      background: var(--pink-soft);
+      color: var(--brown-dark);
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 4px 11px;
+      border-radius: var(--radius-pill);
+      border: 1px solid #EBD0D6;
+    }
+
+    .mod-unit-badge {
+      background: var(--bg-sand);
+      color: var(--brown-latte);
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+    }
+
+    .mod-card-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--brown-dark);
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+
+    .mod-card-components {
+      font-size: 0.83rem;
+      color: var(--brown-latte);
+      line-height: 1.45;
+      margin-bottom: 18px;
+    }
+
+    .mod-card-footer {
+      border-top: 1px solid var(--bg-sand);
+      padding-top: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .mini-progress {
+      flex: 1;
+    }
+
+    .mini-progress-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--brown-mid);
+      margin-bottom: 4px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .mini-track {
+      height: 7px;
+      background: var(--bg-sand);
+      border-radius: var(--radius-pill);
+      overflow: hidden;
+    }
+
+    .mini-fill {
+      height: 100%;
+      background: var(--pink-primary);
+      border-radius: var(--radius-pill);
+      transition: width 0.3s ease;
+    }
+
+    /* Active Module View */
+    .module-banner {
+      background: linear-gradient(135deg, #FFFDFB 0%, #F9ECEE 100%);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 24px 26px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .module-banner-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    .module-banner-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--brown-dark);
+      margin-bottom: 6px;
+    }
+
+    .module-banner-sub {
+      font-size: 0.9rem;
+      color: var(--brown-latte);
+    }
+
+    /* Sticky Subnav */
+    .subnav-bar {
+      position: sticky;
+      top: 71px;
+      z-index: 40;
+      background: rgba(250, 246, 242, 0.95);
+      backdrop-filter: blur(8px);
+      padding: 10px 0;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border-soft);
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .subnav-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .subnav-pill {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      color: var(--brown-mid);
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 8px 15px;
+      border-radius: var(--radius-pill);
+      text-decoration: none;
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+
+    .subnav-pill:hover {
+      background: var(--pink-soft);
+      color: var(--brown-dark);
+      border-color: var(--pink-primary);
+    }
+
+    /* Section Card Wrapper */
+    .study-section {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+      scroll-margin-top: 132px;
+    }
+
+    .study-section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--bg-sand);
+    }
+
+    .study-sec-tag {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--brown-latte);
+      margin-bottom: 3px;
+    }
+
+    .study-sec-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--brown-dark);
+    }
+
+    .study-sec-desc {
+      font-size: 0.9rem;
+      color: var(--brown-mid);
+      margin-top: 3px;
+    }
+
+    /* 1. Vocabulary Flashcards */
+    .vocab-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 14px;
+    }
+
+    .vocab-card {
+      background: var(--bg-page);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .vocab-card:hover {
+      border-color: var(--pink-primary);
+      background: var(--pink-tint);
+    }
+
+    .vocab-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .vocab-en {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--brown-dark);
+    }
+
+    .vocab-cue {
+      font-size: 0.78rem;
+      color: var(--brown-latte);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .audio-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--pink-soft);
+      border: 1px solid #E5C4CB;
+      color: var(--brown-dark);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 1rem;
+      flex-shrink: 0;
+      transition: all 0.18s ease;
+    }
+
+    .audio-btn:hover,
+    .audio-btn.speaking {
+      background: var(--pink-primary);
+      color: #FFFDFB;
+      transform: scale(1.06);
+    }
+
+    .vocab-ru-box {
+      background: var(--bg-card);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 8px 11px;
+      font-size: 0.88rem;
+      color: var(--brown-mid);
+      cursor: pointer;
+      text-align: center;
+      font-weight: 600;
+      transition: all 0.18s ease;
+    }
+
+    .vocab-ru-box.revealed {
+      border-style: solid;
+      background: var(--pink-soft);
+      color: var(--brown-dark);
+      border-color: #E7CAD0;
+    }
+
+    /* 2. Listening & Reading Dialogue */
+    .dialogue-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: var(--bg-sand);
+      padding: 12px 16px;
+      border-radius: var(--radius-md);
+      margin-bottom: 16px;
+    }
+
+    .dialogue-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .dialogue-box {
+      background: var(--bg-page);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .dialogue-hidden-notice {
+      text-align: center;
+      padding: 26px 16px;
+      color: var(--brown-mid);
+      font-weight: 600;
+    }
+
+    .dialogue-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-card);
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .dialogue-line.active-line {
+      background: var(--pink-soft);
+      border-color: var(--pink-primary);
+      box-shadow: 0 3px 10px rgba(212, 140, 153, 0.18);
+    }
+
+    .speaker-tag {
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-sand);
+      color: var(--brown-dark);
+      white-space: nowrap;
+      margin-top: 2px;
+    }
+
+    .speaker-tag.sp-b {
+      background: var(--pink-soft);
+      color: var(--brown-dark);
+    }
+
+    .line-content {
+      flex: 1;
+    }
+
+    .line-en {
+      font-weight: 700;
+      color: var(--brown-dark);
+      font-size: 0.98rem;
+    }
+
+    .line-ru {
+      font-size: 0.86rem;
+      color: var(--brown-latte);
+      margin-top: 3px;
+    }
+
+    /* Comprehension & Quiz Items */
+    .comp-title {
+      font-weight: 800;
+      font-size: 1rem;
+      margin-bottom: 12px;
+      color: var(--brown-dark);
+    }
+
+    .q-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .q-item {
+      background: var(--bg-page);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 15px 17px;
+    }
+
+    .q-prompt {
+      font-weight: 700;
+      font-size: 0.96rem;
+      margin-bottom: 10px;
+      color: var(--brown-dark);
+    }
+
+    .mc-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .mc-btn {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      color: var(--brown-dark);
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 8px 15px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .mc-btn:hover {
+      background: var(--pink-soft);
+      border-color: var(--pink-primary);
+    }
+
+    .mc-btn.selected-correct {
+      background: var(--success-bg);
+      border-color: var(--success-border);
+      color: var(--success-text);
+    }
+
+    .mc-btn.selected-wrong {
+      background: var(--error-bg);
+      border-color: var(--error-border);
+      color: var(--error-text);
+    }
+
+    .feedback-msg {
+      margin-top: 9px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      display: none;
+    }
+
+    .feedback-msg.show {
+      display: block;
+    }
+
+    .feedback-msg.ok {
+      background: var(--success-bg);
+      color: var(--success-text);
+      border: 1px solid var(--success-border);
+    }
+
+    .feedback-msg.err {
+      background: var(--error-bg);
+      color: var(--error-text);
+      border: 1px solid var(--error-border);
+    }
+
+    /* 3. Grammar 5 Stages */
+    .grammar-rule-box {
+      background: var(--pink-tint);
+      border: 1px solid #EBD3D8;
+      border-radius: var(--radius-md);
+      padding: 15px 18px;
+      margin-bottom: 22px;
+    }
+
+    .grammar-rule-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      font-weight: 800;
+      color: var(--brown-dark);
+      font-size: 0.95rem;
+    }
+
+    .grammar-rule-body {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: var(--brown-mid);
+      line-height: 1.6;
+    }
+
+    .grammar-rule-body ul {
+      padding-left: 20px;
+      margin-top: 6px;
+    }
+
+    .stage-block {
+      margin-bottom: 26px;
+      padding-bottom: 22px;
+      border-bottom: 1px dashed var(--border-strong);
+    }
+
+    .stage-block:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .stage-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .stage-pill {
+      background: var(--brown-dark);
+      color: #FFFDFB;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 4px 11px;
+      border-radius: var(--radius-pill);
+    }
+
+    .stage-title {
+      font-weight: 800;
+      font-size: 1.04rem;
+      color: var(--brown-dark);
+    }
+
+    .stage-subtitle {
+      font-size: 0.85rem;
+      color: var(--brown-latte);
+      width: 100%;
+    }
+
+    .input-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .text-input {
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--brown-dark);
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 8px 13px;
+      min-width: 190px;
+      flex: 1;
+      max-width: 380px;
+      outline: none;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .text-input:focus {
+      border-color: var(--pink-hover);
+      box-shadow: 0 0 0 3px rgba(230, 174, 184, 0.25);
+    }
+
+    .text-input.input-ok {
+      border-color: var(--success-text);
+      background: var(--success-bg);
+    }
+
+    .text-input.input-err {
+      border-color: var(--error-text);
+      background: var(--error-bg);
+    }
+
+    .cue-badge {
+      background: var(--bg-sand);
+      color: var(--brown-mid);
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 3px 9px;
+      border-radius: var(--radius-sm);
+    }
+
+    /* Stage 4: Sentence Builder */
+    .builder-answer-zone {
+      min-height: 46px;
+      background: var(--bg-card);
+      border: 1.5px dashed var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .builder-pool {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 10px;
+    }
+
+    .word-tile {
+      background: var(--pink-soft);
+      border: 1px solid #E2BEC5;
+      color: var(--brown-dark);
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .word-tile:hover {
+      background: var(--pink-primary);
+    }
+
+    .word-tile.used {
+      opacity: 0.35;
+      pointer-events: none;
+    }
+
+    .word-tile.in-answer {
+      background: var(--brown-dark);
+      color: #FFFDFB;
+      border-color: var(--brown-dark);
+    }
+
+    /* 5. Speaking Section */
+    .speaking-callout {
+      background: linear-gradient(135deg, #F9ECEE 0%, #F3ECE4 100%);
+      border: 1px solid #E6CFD4;
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      font-size: 0.94rem;
+      color: var(--brown-dark);
+      font-weight: 600;
+    }
+
+    .speaking-q-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .speaking-q-card {
+      background: var(--bg-page);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .speaking-q-en {
+      font-family: 'Lora', Georgia, serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--brown-dark);
+    }
+
+    .speaking-q-ru {
+      font-size: 0.85rem;
+      color: var(--brown-latte);
+      margin-top: 2px;
+    }
+
+    .templates-box {
+      background: var(--bg-page);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+    }
+
+    .template-item {
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border-soft);
+      font-size: 0.92rem;
+    }
+
+    .template-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .template-en {
+      font-weight: 700;
+      color: var(--brown-dark);
+    }
+
+    .template-ru {
+      color: var(--brown-latte);
+      font-size: 0.85rem;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Footer */
+    .app-footer {
+      text-align: center;
+      padding: 24px 20px;
+      color: var(--brown-latte);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border-soft);
+      background: var(--bg-card);
+    }
+
+    @media (max-width: 640px) {
+      .hero-title {
+        font-size: 1.42rem;
+      }
+      .module-banner-title {
+        font-size: 1.35rem;
+      }
+      .study-section {
+        padding: 18px 15px;
+      }
+      .subnav-bar {
+        top: 66px;
+      }
+      .text-input {
+        max-width: 100%;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sticky Top Header -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand" onclick="showMainMenu()" role="button" tabindex="0">
+        <div class="brand-icon">☕</div>
+        <div>
+          <div class="brand-title">English File Beginner • Revision Hub</div>
+          <div class="brand-sub">Интерактивный тренажёр для повторения (Units 1A–9B)</div>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <div class="speed-toggle" title="Скорость озвучивания">
+          <button type="button" class="speed-opt active" id="speed-1" onclick="setSpeechRate(1.0)">1.0x Норм</button>
+          <button type="button" class="speed-opt" id="speed-075" onclick="setSpeechRate(0.75)">0.75x Медленнее</button>
+        </div>
+        <button type="button" class="btn btn-soft btn-sm hidden" id="back-to-menu-btn" onclick="showMainMenu()">
+          ← В главное меню
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="container">
+    <!-- MAIN MENU VIEW -->
+    <section id="main-menu-view">
+      <div class="hero-card">
+        <div class="hero-top">
+          <div>
+            <div class="hero-badge">🌸 Программа повторения на перерыв • Уровень Beginner (A1)</div>
+            <h1 class="hero-title">Добро пожаловать в твой уютный тренажёр английского!</h1>
+            <p class="hero-desc">
+              Здесь собраны все темы, которые мы прошли по учебнику <strong>English File 3rd Edition Beginner</strong> с самого первого урока до юнита 9B. Занимайся в комфортном темпе, чтобы за время перерыва сохранить и укрепить знания.
+            </p>
+          </div>
+        </div>
+
+        <div class="guide-grid">
+          <div class="guide-step">
+            <div class="guide-num">1</div>
+            <div class="guide-text"><strong>10–15 минут в день:</strong> выбирай любую тему по порядку или ту, которую хочется освежить прямо сейчас.</div>
+          </div>
+          <div class="guide-step">
+            <div class="guide-num">2</div>
+            <div class="guide-text"><strong>Слушай и повторяй:</strong> нажимай 🔊 на карточках слов и в диалогах. Вверху можно включить медленный темп 0.75x.</div>
+          </div>
+          <div class="guide-step">
+            <div class="guide-num">3</div>
+            <div class="guide-text"><strong>5 шагов грамматики:</strong> от простого выбора варианта до самостоятельного перевода предложений.</div>
+          </div>
+          <div class="guide-step">
+            <div class="guide-num">4</div>
+            <div class="guide-text"><strong>Квиз и Speaking:</strong> в конце каждого блока тебя ждёт мини-тест и вопросы с шаблонами для устных ответов.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Overall Progress -->
+      <div class="overall-progress-card">
+        <div class="progress-info">
+          <div class="progress-header-row">
+            <span>Общий прогресс повторения</span>
+            <span id="overall-progress-text">0% (0 / 0 заданий)</span>
+          </div>
+          <div class="progress-bar-track">
+            <div class="progress-bar-fill" id="overall-progress-fill" style="width: 0%"></div>
+          </div>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm" onclick="resetProgress()">Сбросить прогресс</button>
+      </div>
+
+      <div class="section-heading-row">
+        <h2 class="section-heading">Выбери раздел по теме</h2>
+        <span style="font-size: 0.86rem; color: var(--brown-latte);">9 тематических блоков • Units 1A–9B</span>
+      </div>
+
+      <div class="modules-grid" id="modules-grid"></div>
+    </section>
+
+    <!-- MODULE DETAIL VIEW -->
+    <section id="module-view" class="hidden"></section>
+  </main>
+
+  <footer class="app-footer">
+    English File 3rd Edition Beginner (Units 1A–9B + Practical English 1–4) • Сделано с заботой для комфортной практики английского
+  </footer>
+
+  <script>
+    // =========================================================================
+    // 1. CURRICULUM DATA (ALL 9 MODULES — COMPLETE & AUTHENTIC)
+    // =========================================================================
+    const MODULES = [
+      {
+        id: 1,
+        title: 'Verb "to be" (Singular) & First Meetings',
+        units: 'Units 1A–1B + Practical English 1',
+        components: '(глагол be в ед. ч.: I, you, he, she, it; вопросы Where are you from?; страны, числа 0–10, дни недели, заселение в отель и бронь столика)',
+        grammarRuleTitle: 'Памятка: Глагол to be в единственном числе',
+        grammarRuleHtml: `
+          <p>Глагол <strong>be</strong> (быть, являться) меняется в зависимости от местоимения:</p>
+          <ul>
+            <li><strong>I am (I'm)</strong> — Я есть: <em>I'm Anna. I'm from Russia.</em></li>
+            <li><strong>You are (You're)</strong> — Ты / Вы есть: <em>You're in room 5. Are you from Spain?</em></li>
+            <li><strong>He / She / It is (He's / She's / It's)</strong> — Он / Она / Это есть: <em>He's from Italy. She's a student. It's Monday.</em></li>
+            <li><strong>Отрицание:</strong> добавляем <em>not</em> → <em>I'm not, you aren't, he/she/it isn't</em>.</li>
+            <li><strong>Вопрос:</strong> ставим <em>Am / Are / Is</em> на первое место → <em>Where are you from? Is she from London?</em></li>
+          </ul>
+        `,
+        vocab: [
+          { en: 'Where are you from?', cue: 'вопрос о стране', ru: 'Откуда вы? / Откуда ты?' },
+          { en: 'Nice to meet you', cue: 'приветствие', ru: 'Приятно познакомиться' },
+          { en: 'I have a reservation', cue: 'в отеле / ресторане', ru: 'У меня забронирован номер / столик' },
+          { en: 'Can you spell that, please?', cue: 'просьба', ru: 'Не могли бы вы произнести это по буквам?' },
+          { en: 'room number', cue: 'существительное', ru: 'номер комнаты (в отеле)' },
+          { en: 'Wednesday', cue: 'день недели', ru: 'среда' },
+          { en: 'Thursday', cue: 'день недели', ru: 'четверг' },
+          { en: 'zero / oh', cue: 'число 0', ru: 'ноль (в номерах телефонов/комнат)' },
+          { en: 'Spain / Spanish', cue: 'страна', ru: 'Испания / испанский' },
+          { en: 'Turkey', cue: 'страна', ru: 'Турция' }
+        ],
+        dialogue: {
+          title: 'At the Hotel Reception (Заселение в отель)',
+          lines: [
+            { sp: 'Receptionist', en: 'Good evening. Can I help you?', ru: 'Добрый вечер. Могу я вам помочь?' },
+            { sp: 'Guest', en: 'Hello. Yes, I have a reservation. My name is Elena Petrova.', ru: 'Здравствуйте. Да, у меня бронь. Меня зовут Елена Петрова.' },
+            { sp: 'Receptionist', en: 'Can you spell your surname, please?', ru: 'Не могли бы вы продиктовать фамилию по буквам, пожалуйста?' },
+            { sp: 'Guest', en: 'Yes, it is P-E-T-R-O-V-A.', ru: 'Да, P-E-T-R-O-V-A.' },
+            { sp: 'Receptionist', en: 'Thank you. Where are you from, Ms Petrova?', ru: 'Спасибо. Откуда вы, госпожа Петрова?' },
+            { sp: 'Guest', en: 'I am from Moscow, in Russia.', ru: 'Я из Москвы, из России.' },
+            { sp: 'Receptionist', en: 'Welcome to London! You are in room seven. Here is your key.', ru: 'Добро пожаловать в Лондон! Ваш номер семь. Вот ваш ключ.' }
+          ],
+          questions: [
+            { q: '1. Какая фамилия у гостьи?', options: ['Ivanova', 'Petrova', 'Smirnova'], ans: 1, exp: 'Она произносит по буквам: P-E-T-R-O-V-A.' },
+            { q: '2. Откуда приехала Елена?', options: ['Из Лондона', 'Из Испании', 'Из Москвы'], ans: 2, exp: 'Elena: "I am from Moscow, in Russia."' },
+            { q: '3. Какой номер комнаты ей дали?', options: ['Room 7', 'Room 10', 'Room 5'], ans: 0, exp: 'Администратор говорит: "You are in room seven."' }
+          ]
+        },
+        grammar: {
+          stage1: [
+            { q: 'Hello! I ___ Maria.', options: ['am', 'is', 'are'], ans: 'am', exp: 'С местоимением I всегда используется форма am.' },
+            { q: 'Where ___ he from?', options: ['am', 'is', 'are'], ans: 'is', exp: 'Для he / she / it используем is.' },
+            { q: '___ you from Italy?', options: ['Am', 'Is', 'Are'], ans: 'Are', exp: 'С местоимением you используется форма are.' },
+            { q: 'Today ___ Friday. Tomorrow is Saturday.', options: ['am', 'is', 'are'], ans: 'is', exp: 'Today (сегодня) заменяется на it → it is.' }
+          ],
+          stage2: [
+            { prompt: 'She ___ from Brazil.', cue: 'be', ans: ['is', "'s"], hint: 'is' },
+            { prompt: 'I ___ not from Germany. I am from Poland.', cue: 'be', ans: ['am', "'m"], hint: 'am' },
+            { prompt: '___ it room number nine?', cue: 'be', ans: ['Is'], hint: 'Is' },
+            { prompt: 'You ___ in class 3.', cue: 'be', ans: ['are', "'re"], hint: 'are' }
+          ],
+          stage3: [
+            { prompt: 'My name ___ Alex.', ans: ['is', "'s"], hint: 'is' },
+            { prompt: 'Where ___ you from?', ans: ['are'], hint: 'are' },
+            { prompt: 'No, she ___ from Spain. She is from Mexico.', ans: ["isn't", 'is not'], hint: "isn't" },
+            { prompt: 'Hi! ___ am from Saint Petersburg.', ans: ['I'], hint: 'I' }
+          ],
+          stage4: [
+            { words: ['from', 'Where', 'you', 'are', '?'], ans: 'Where are you from?' },
+            { words: ['to', 'Nice', 'you', 'meet', '.'], ans: 'Nice to meet you.' },
+            { words: ['is', 'She', 'not', 'China', 'from', '.'], ans: 'She is not from China.' }
+          ],
+          stage5: [
+            { ru: 'Я из России.', cue: 'I / from / Russia', ans: ["I'm from Russia.", 'I am from Russia.'], model: "I'm from Russia." },
+            { ru: 'Откуда он?', cue: 'Where / he / from', ans: ["Where's he from?", 'Where is he from?'], model: 'Where is he from?' },
+            { ru: 'Она не из Англии.', cue: 'She / not / England', ans: ["She isn't from England.", 'She is not from England.', "She's not from England."], model: "She isn't from England." }
+          ]
+        },
+        quiz: [
+          { q: 'Как правильно спросить «Откуда вы?»', options: ['Where you are from?', 'Where are you from?', 'Where is you from?'], ans: 1, exp: 'В вопросе глагол are ставится перед подлежащим you.' },
+          { q: 'Какой день недели идёт после Tuesday (вторник)?', options: ['Thursday', 'Wednesday', 'Monday'], ans: 1, exp: 'Tuesday → Wednesday (среда) → Thursday (четверг).' },
+          { q: 'Выбери правильный ответ на вопрос "Is he from Japan?"', options: ['Yes, he is.', 'Yes, she is.', 'Yes, he are.'], ans: 0, exp: 'Краткий утвердительный ответ с he: Yes, he is.' },
+          { q: 'Что означает фраза "I have a reservation"?', options: ['Я опоздал', 'У меня забронировано', 'Мне нужен счёт'], ans: 1, exp: 'Reservation — бронирование (номера в отеле или столика).' },
+          { q: 'Какое число идёт перед nine?', options: ['seven', 'ten', 'eight'], ans: 2, exp: 'Seven (7), eight (8), nine (9).' }
+        ],
+        speaking: {
+          questions: [
+            { en: 'What is your name, and how do you spell it?', ru: 'Как вас зовут и как это пишется по буквам?' },
+            { en: 'Where are you from?', ru: 'Откуда вы?' },
+            { en: 'What day is it today? What is your favourite day of the week?', ru: 'Какой сегодня день? Какой ваш любимый день недели?' }
+          ],
+          templates: [
+            { en: 'My name is [Name]. It is spelled [N-A-M-E].', ru: 'Меня зовут [Имя]. Это пишется по буквам...' },
+            { en: 'I am from [City], in [Country].', ru: 'Я из [город], из [страна].' },
+            { en: 'Today is [Monday/Tuesday...]. My favourite day is Saturday!', ru: 'Сегодня [день недели]. Мой любимый день — суббота!' }
+          ]
+        }
+      },
+
+      {
+        id: 2,
+        title: 'Verb "to be" (Plural) & Personal Information',
+        units: 'Units 2A–2B',
+        components: '(глагол be во мн. ч.: we, you, they; вопросы с Wh- и How; национальности, числа 11–100, возраст, номер телефона и e-mail)',
+        grammarRuleTitle: 'Памятка: Глагол to be во множественном числе и вопросы',
+        grammarRuleHtml: `
+          <p>Для множественного числа всегда используется форма <strong>are</strong>:</p>
+          <ul>
+            <li><strong>We are (We're)</strong> — Мы: <em>We're Russian. We aren't American.</em></li>
+            <li><strong>You are (You're)</strong> — Вы: <em>Are you on holiday?</em></li>
+            <li><strong>They are (They're)</strong> — Они: <em>They're from France. They're French.</em></li>
+            <li><strong>Вопросительные слова:</strong> <em>What</em> (что/какой), <em>Where</em> (где/откуда), <em>Who</em> (кто), <em>How old</em> (сколько лет).</li>
+            <li><strong>Важно про возраст:</strong> по-английски мы говорим «Я есть 30 лет» → <em>I am 30 (years old)</em>.</li>
+          </ul>
+        `,
+        vocab: [
+          { en: 'We are on holiday', cue: 'фраза', ru: 'Мы в отпуске / на каникулах' },
+          { en: 'We are on business', cue: 'фраза', ru: 'Мы в командировке (по работе)' },
+          { en: 'How old are you?', cue: 'вопрос', ru: 'Сколько тебе / вам лет?' },
+          { en: 'What is your phone number?', cue: 'вопрос', ru: 'Какой у вас номер телефона?' },
+          { en: 'email address', cue: 'существительное', ru: 'адрес электронной почты' },
+          { en: 'at (@) / dot (.)', cue: 'символы в почте', ru: 'собачка (@) / точка (.)' },
+          { en: 'Italian / French', cue: 'национальности', ru: 'итальянец (итальянский) / француз (французский)' },
+          { en: 'fifteen / fifty', cue: 'числа 15 и 50', ru: 'пятнадцать (15) / пятьдесят (50)' },
+          { en: 'married / single', cue: 'семейное положение', ru: 'женат (замужем) / холост (не замужем)' }
+        ],
+        dialogue: {
+          title: 'At the Language School (Регистрация на курсы)',
+          lines: [
+            { sp: 'Admin', en: 'Hello! Are you new students here?', ru: 'Здравствуйте! Вы новые студенты здесь?' },
+            { sp: 'Clara', en: 'Yes, we are. I am Clara, and this is my husband, Marco.', ru: 'Да. Я Клара, а это мой муж, Марко.' },
+            { sp: 'Admin', en: 'Nice to meet you. Are you Spanish?', ru: 'Приятно познакомиться. Вы испанцы?' },
+            { sp: 'Marco', en: 'No, we aren’t. We are Italian, from Milan.', ru: 'Нет. Мы итальянцы, из Милана.' },
+            { sp: 'Admin', en: 'Oh, lovely! How old are you, Clara?', ru: 'О, прекрасно! Сколько вам лет, Клара?' },
+            { sp: 'Clara', en: 'I am thirty-two, and Marco is thirty-five.', ru: 'Мне тридцать два, а Марко тридцать пять.' },
+            { sp: 'Admin', en: 'What is your email address?', ru: 'Какой у вас адрес электронной почты?' },
+            { sp: 'Clara', en: 'It is clara.rossi@mail.com.', ru: 'clara.rossi@mail.com.' }
+          ],
+          questions: [
+            { q: '1. Кто по национальности Клара и Марко?', options: ['Испанцы', 'Итальянцы', 'Французы'], ans: 1, exp: 'Марко говорит: "We are Italian, from Milan."' },
+            { q: '2. Сколько лет Кларе?', options: ['23', '32', '35'], ans: 1, exp: 'Clara: "I am thirty-two" (32).' },
+            { q: '3. Кем приходится Марко Кларе?', options: ['Братом', 'Другом', 'Мужем'], ans: 2, exp: 'Clara: "this is my husband, Marco."' }
+          ]
+        },
+        grammar: {
+          stage1: [
+            { q: 'We ___ from Moscow, we are from Kazan.', options: ["isn't", "aren't", 'am not'], ans: "aren't", exp: 'С местоимением we используется форма are / aren’t.' },
+            { q: '___ old is your sister?', options: ['What', 'Who', 'How'], ans: 'How', exp: 'Вопрос о возрасте начинается с How old...' },
+            { q: 'They are from France. They are ___.', options: ['France', 'French', 'German'], ans: 'French', exp: 'Страна — France, национальность — French.' },
+            { q: '___ is your email address?', options: ['What', 'Where', 'How'], ans: 'What', exp: 'Для номера телефона, имени и почты используем What.' }
+          ],
+          stage2: [
+            { prompt: 'They ___ on holiday in Greece.', cue: 'be', ans: ['are', "'re"], hint: 'are' },
+            { prompt: '___ you and Tom in the same class?', cue: 'be', ans: ['Are'], hint: 'Are' },
+            { prompt: 'My parents ___ not at home today.', cue: 'be', ans: ['are', "'re"], hint: 'are' },
+            { prompt: 'How old ___ your children?', cue: 'be', ans: ['are'], hint: 'are' }
+          ],
+          stage3: [
+            { prompt: 'We ___ students at this school.', ans: ['are', "'re"], hint: 'are' },
+            { prompt: 'No, they ___ American. They are Canadian.', ans: ["aren't", 'are not'], hint: "aren't" },
+            { prompt: '___ is that woman? — She is our new teacher.', ans: ['Who'], hint: 'Who' },
+            { prompt: 'I ___ twenty-eight years old.', ans: ['am', "'m"], hint: 'am' }
+          ],
+          stage4: [
+            { words: ['are', 'How', 'you', 'old', '?'], ans: 'How old are you?' },
+            { words: ['not', 'We', 'are', 'business', 'on', '.'], ans: 'We are not on business.' },
+            { words: ['your', 'What', 'is', 'number', 'phone', '?'], ans: 'What is your phone number?' }
+          ],
+          stage5: [
+            { ru: 'Мы не в отпуске.', cue: 'We / not / on holiday', ans: ["We aren't on holiday.", 'We are not on holiday.', "We're not on holiday."], model: "We aren't on holiday." },
+            { ru: 'Они из Италии. Они итальянцы.', cue: 'They / Italy / Italian', ans: ["They're from Italy. They're Italian.", 'They are from Italy. They are Italian.'], model: 'They are from Italy. They are Italian.' },
+            { ru: 'Сколько тебе лет?', cue: 'How old / you', ans: ['How old are you?'], model: 'How old are you?' }
+          ]
+        },
+        quiz: [
+          { q: 'Как правильно сказать «Мне 25 лет»?', options: ['I have 25.', 'I am 25.', 'My age 25.'], ans: 1, exp: 'В английском возраст выражается через глагол to be: I am 25.' },
+          { q: 'Как читается символ @ в адресе электронной почты?', options: ['dot', 'at', 'dash'], ans: 1, exp: '@ читается как "at", а точка (.) — как "dot".' },
+          { q: 'Выбери правильную пару «Страна — Национальность»:', options: ['Japan — Japanian', 'Brazil — Brazilian', 'Spain — Spainish'], ans: 1, exp: 'Правильно: Brazil — Brazilian (а также Japanese, Spanish).' },
+          { q: 'Как написать цифрами число "forty-seven"?', options: ['47', '74', '14'], ans: 0, exp: 'Forty = 40, seven = 7 → 47.' },
+          { q: 'Выбери правильный вопрос:', options: ['Are they from Mexico?', 'Is they from Mexico?', 'They are from Mexico?'], ans: 0, exp: 'В вопросе с they на первом месте стоит Are.' }
+        ],
+        speaking: {
+          questions: [
+            { en: 'How old are you, and what is your nationality?', ru: 'Сколько вам лет и кто вы по национальности?' },
+            { en: 'What is your phone number and email address?', ru: 'Какой у вас номер телефона и адрес электронной почты?' },
+            { en: 'When you travel, are you usually on holiday or on business?', ru: 'Когда вы путешествуете, вы обычно в отпуске или в командировке?' }
+          ],
+          templates: [
+            { en: 'I am [age] years old, and I am Russian.', ru: 'Мне [возраст] лет, и я русский / русская.' },
+            { en: 'My email address is [name] at gmail dot com.', ru: 'Мой имейл — [имя] собачка gmail точка com.' },
+            { en: 'When I travel, I am usually on holiday!', ru: 'Когда я путешествую, я обычно в отпуске!' }
+          ]
+        }
+      },
+
+      {
+        id: 3,
+        title: 'Everyday Things, Plurals & Café Ordering',
+        units: 'Units 3A–3B + Practical English 2',
+        components: '(ед. и мн. число существительных, артикли a/an, указательные местоимения this/that/these/those; вещи в сумке, сувениры, цены и заказ в кафе)',
+        grammarRuleTitle: 'Памятка: Артикли a/an, множественное число и this/that/these/those',
+        grammarRuleHtml: `
+          <ul>
+            <li><strong>a / an (только для 1 предмета!):</strong> <em>a</em> перед согласным звуком (<em>a key, a bag</em>), <em>an</em> перед гласным (<em>an umbrella, an ID card</em>).</li>
+            <li><strong>Множественное число:</strong> обычно добавляем <strong>-s</strong> (<em>books, pens</em>). После <em>-s, -ss, -sh, -ch, -x</em> добавляем <strong>-es</strong> (<em>watches, glasses</em>). Согласная + y → <strong>-ies</strong> (<em>dictionaries</em>). Исключения: <em>a man → men, a woman → women, a child → children</em>.</li>
+            <li><strong>Указательные местоимения:</strong><br/>
+              Рядом (тут): <strong>this</strong> (ед. ч.) / <strong>these</strong> (мн. ч.)<br/>
+              Далеко (там): <strong>that</strong> (ед. ч.) / <strong>those</strong> (мн. ч.)</li>
+          </ul>
+        `,
+        vocab: [
+          { en: 'a wallet / a purse', cue: 'вещи в сумке', ru: 'бумажник / женский кошелёк' },
+          { en: 'an umbrella', cue: 'вещи в сумке', ru: 'зонт' },
+          { en: 'keys / glasses', cue: 'множественное число', ru: 'ключи / очки' },
+          { en: 'a credit card / an ID card', cue: 'документы', ru: 'кредитная карта / удостоверение личности' },
+          { en: 'headphones / charger', cue: 'гаджеты', ru: 'наушники / зарядное устройство' },
+          { en: 'How much is it?', cue: 'покупки', ru: 'Сколько это стоит?' },
+          { en: 'Can I have a coffee, please?', cue: 'в кафе', ru: 'Можно мне кофе, пожалуйста?' },
+          { en: 'Here you are', cue: 'в кафе / магазине', ru: 'Вот, пожалуйста (когда что-то подают)' },
+          { en: 'Anything else?', cue: 'вопрос продавца', ru: 'Что-нибудь ещё?' }
+        ],
+        dialogue: {
+          title: 'At a London Café (Заказ в кафе)',
+          lines: [
+            { sp: 'Barista', en: 'Hi! What can I get you?', ru: 'Привет! Что вам приготовить?' },
+            { sp: 'Customer', en: 'Hello. Can I have a cappuccino and a chocolate croissant, please?', ru: 'Здравствуйте. Можно мне капучино и шоколадный круассан, пожалуйста?' },
+            { sp: 'Barista', en: 'Regular or large cappuccino?', ru: 'Обычный или большой капучино?' },
+            { sp: 'Customer', en: 'Regular, please. Oh, and how much are those sandwiches?', ru: 'Обычный, пожалуйста. О, а сколько стоят вон те сэндвичи?' },
+            { sp: 'Barista', en: 'They are four pounds fifty each.', ru: 'Они по четыре фунта пятьдесят пенсов каждый.' },
+            { sp: 'Customer', en: 'Okay, just the coffee and the croissant, thanks.', ru: 'Хорошо, тогда только кофе и круассан, спасибо.' },
+            { sp: 'Barista', en: 'That’s five pounds twenty, please. Here you are!', ru: 'С вас пять фунтов двадцать пенсов, пожалуйста. Вот ваш заказ!' }
+          ],
+          questions: [
+            { q: '1. Какой размер капучино выбрал покупатель?', options: ['Большой (large)', 'Обычный (regular)', 'Маленький (small)'], ans: 1, exp: 'Покупатель говорит: "Regular, please."' },
+            { q: '2. Сколько стоит один сэндвич?', options: ['£4.50', '£5.20', '£3.50'], ans: 0, exp: 'Barista: "They are four pounds fifty each."' },
+            { q: '3. Купил ли посетитель сэндвич?', options: ['Да, два сэндвича', 'Нет, только кофе и круассан', 'Да, один сэндвич'], ans: 1, exp: 'Customer: "Okay, just the coffee and the croissant, thanks."' }
+          ]
+        },
+        grammar: {
+          stage1: [
+            { q: 'It is ___ umbrella.', options: ['a', 'an', '—'], ans: 'an', exp: 'Слово umbrella начинается с гласного звука → an umbrella.' },
+            { q: 'Look at ___ shoes over there! They are very nice.', options: ['this', 'these', 'those'], ans: 'those', exp: 'Shoes — мн. число, over there (вон там, далеко) → those.' },
+            { q: 'I have two ___ in my bag.', options: ['watch', 'watchs', 'watches'], ans: 'watches', exp: 'После -ch во множественном числе добавляется -es: watches.' },
+            { q: '___ is my new phone right here in my hand.', options: ['This', 'That', 'These'], ans: 'This', exp: 'Предмет один и он в руке (рядом) → This.' }
+          ],
+          stage2: [
+            { prompt: 'What are ___ in English? (эти вещи рядом)', cue: 'this/these', ans: ['these'], hint: 'these' },
+            { prompt: 'There are three ___ at the bus stop.', cue: 'woman', ans: ['women'], hint: 'women' },
+            { prompt: 'Can I have ___ espresso, please?', cue: 'a/an', ans: ['an'], hint: 'an' },
+            { prompt: 'How much is ___ T-shirt over there?', cue: 'this/that', ans: ['that'], hint: 'that' }
+          ],
+          stage3: [
+            { prompt: 'Excuse me, where are my ___? I cannot see without them!', ans: ['glasses'], hint: 'glasses' },
+            { prompt: 'It is ___ identity card.', ans: ['an'], hint: 'an' },
+            { prompt: '___ keys on the table here are mine.', ans: ['These'], hint: 'These' },
+            { prompt: 'How ___ is this souvenir? — It is ten euros.', ans: ['much'], hint: 'much' }
+          ],
+          stage4: [
+            { words: ['I', 'Can', 'have', 'tea,', 'a', 'please?'], ans: 'Can I have a tea, please?' },
+            { words: ['much', 'are', 'How', 'postcards', 'these', '?'], ans: 'How much are these postcards?' },
+            { words: ['in', 'What', 'is', 'bag', 'your', '?'], ans: 'What is in your bag?' }
+          ],
+          stage5: [
+            { ru: 'Сколько стоит этот зонт?', cue: 'How much / this / umbrella', ans: ['How much is this umbrella?', "How much's this umbrella?"], model: 'How much is this umbrella?' },
+            { ru: 'Можно мне стакан воды, пожалуйста?', cue: 'Can I have / water', ans: ['Can I have a water, please?', 'Can I have a glass of water, please?'], model: 'Can I have a water, please?' },
+            { ru: 'Эти ключи в моей сумке.', cue: 'These keys / in / my bag', ans: ['These keys are in my bag.'], model: 'These keys are in my bag.' }
+          ]
+        },
+        quiz: [
+          { q: 'Выбери правильную форму множественного числа для слова "dictionary":', options: ['dictionarys', 'dictionaries', 'dictionaryes'], ans: 1, exp: 'Согласная + y меняется на -ies: dictionaries.' },
+          { q: 'Перед каким словом нужно поставить артикль "an"?', options: ['wallet', 'ticket', 'orange juice'], ans: 2, exp: 'Orange начинается с гласного звука → an orange juice.' },
+          { q: 'Как спросить цену нескольких сувениров, которые лежат рядом с вами?', options: ['How much is this?', 'How much are these?', 'How much are those?'], ans: 1, exp: 'Несколько предметов рядом → these + are.' },
+          { q: 'Что ответит бариста, протягивая вам кофе?', options: ['Here you are.', 'Where are you from?', 'See you tomorrow.'], ans: 0, exp: '"Here you are" — «Вот, пожалуйста».' },
+          { q: 'Какое слово является исключением во множественном числе?', options: ['bags', 'children', 'phones'], ans: 1, exp: 'A child → children (без окончания -s).' }
+        ],
+        speaking: {
+          questions: [
+            { en: 'What things are in your bag right now?', ru: 'Какие вещи сейчас лежат в вашей сумке?' },
+            { en: 'What do you usually order in a café?', ru: 'Что вы обычно заказываете в кафе?' },
+            { en: 'What souvenirs do you like to buy when you travel?', ru: 'Какие сувениры вы любите покупать в путешествиях?' }
+          ],
+          templates: [
+            { en: 'In my bag, I have a phone, keys, a wallet, and tissues.', ru: 'В моей сумке есть телефон, ключи, кошелёк и салфетки.' },
+            { en: 'In a café, I usually have a cappuccino and a sandwich.', ru: 'В кафе я обычно беру капучино и сэндвич.' },
+            { en: 'I usually buy magnets, postcards, or local tea.', ru: 'Обычно я покупаю магниты, открытки или местный чай.' }
+          ]
+        }
+      },
+
+      {
+        id: 4,
+        title: 'Family, Possessives & Descriptions',
+        units: 'Units 4A–4B',
+        components: '(притяжательные местоимения my/your/his/her/our/their, притяжательный падеж \'s, место прилагательных; семья и друзья, цвета и базовые прилагательные)',
+        grammarRuleTitle: 'Памятка: Притяжательные местоимения, \'s и прилагательные',
+        grammarRuleHtml: `
+          <ul>
+            <li><strong>Притяжательные местоимения:</strong> I → <strong>my</strong>, you → <strong>your</strong>, he → <strong>his</strong>, she → <strong>her</strong>, it → <strong>its</strong>, we → <strong>our</strong>, they → <strong>their</strong>.</li>
+            <li><strong>Притяжательный падеж ('s):</strong> добавляем к имени владельца: <em>Anna's sister</em> (сестра Анны), <em>my husband's car</em> (машина моего мужа).</li>
+            <li><strong>Прилагательные в английском:</strong><br/>
+              1. Всегда стоят <strong>ПЕРЕД</strong> существительным: <em>a red car</em> (не <s>a car red</s>).<br/>
+              2. <strong>Не меняются</strong> по числам: <em>a big house → two big houses</em> (без окончания -s у прилагательного!).</li>
+          </ul>
+        `,
+        vocab: [
+          { en: 'husband / wife', cue: 'семья', ru: 'муж / жена' },
+          { en: 'parents / children', cue: 'семья', ru: 'родители / дети' },
+          { en: 'brother / sister', cue: 'семья', ru: 'брат / сестра' },
+          { en: 'son / daughter', cue: 'семья', ru: 'сын / дочь' },
+          { en: 'expensive / cheap', cue: 'прилагательные', ru: 'дорогой / дешёвый' },
+          { en: 'fast / slow', cue: 'прилагательные', ru: 'быстрый / медленный' },
+          { en: 'new / old', cue: 'прилагательные', ru: 'новый / старый' },
+          { en: 'long / short', cue: 'прилагательные', ru: 'длинный / короткий' },
+          { en: 'handsome / beautiful', cue: 'внешность', ru: 'красивый (о мужчине) / красивая' }
+        ],
+        dialogue: {
+          title: 'Looking at Family Photos (Смотрим семейные фото)',
+          lines: [
+            { sp: 'Sophie', en: 'Look, this is a photo of my family in Scotland.', ru: 'Смотри, это фотография моей семьи в Шотландии.' },
+            { sp: 'David', en: 'Oh, nice! Who is that tall man next to your mother?', ru: 'О, здорово! Кто этот высокий мужчина рядом с твоей мамой?' },
+            { sp: 'Sophie', en: 'That’s my brother, Liam. And the woman in the green dress is his wife, Kate.', ru: 'Это мой брат Лиам. А женщина в зелёном платье — его жена Кейт.' },
+            { sp: 'David', en: 'They have a very cute dog! What is its name?', ru: 'У них очень милая собака! Как её зовут?' },
+            { sp: 'Sophie', en: 'His name is Charlie. He is only two years old.', ru: 'Его зовут Чарли. Ему всего два года.' },
+            { sp: 'David', en: 'And is that your parents’ house in the background?', ru: 'А вон то на заднем плане — дом твоих родителей?' },
+            { sp: 'Sophie', en: 'Yes, it is. It is a very old house, but it has a big garden.', ru: 'Да. Это очень старый дом, но у него большой сад.' }
+          ],
+          questions: [
+            { q: '1. Кто такая Кейт на фотографии?', options: ['Сестра Софи', 'Жена брата Софи', 'Мама Софи'], ans: 1, exp: 'Sophie: "That’s my brother, Liam. And the woman... is his wife, Kate."' },
+            { q: '2. Какого цвета платье на Кейт?', options: ['Синего', 'Красного', 'Зелёного'], ans: 2, exp: 'В тексте: "in the green dress".' },
+            { q: '3. Какой дом у родителей Софи?', options: ['Новый и маленький', 'Очень старый, с большим садом', 'Дорогой и современный'], ans: 1, exp: 'Sophie: "It is a very old house, but it has a big garden."' }
+          ]
+        },
+        grammar: {
+          stage1: [
+            { q: 'This is my brother. ___ name is Daniel.', options: ['Her', 'His', 'Their'], ans: 'His', exp: 'Для мужчины (brother) используем притяжательное местоимение his.' },
+            { q: 'They have a new car. ___ car is very fast.', options: ['Our', 'Your', 'Their'], ans: 'Their', exp: 'They (они) → their (их).' },
+            { q: 'Выбери правильную фразу:', options: ['two blues bags', 'two blue bags', 'two bags blue'], ans: 'two blue bags', exp: 'Прилагательное стоит перед существительным и не имеет окончания -s.' },
+            { q: 'She is ___ sister.', options: ['Mark', "Mark's", 'Marks'], ans: "Mark's", exp: 'Притяжательный падеж с именем: Mark’s sister.' }
+          ],
+          stage2: [
+            { prompt: 'We love ___ new apartment in the city centre.', cue: 'we', ans: ['our'], hint: 'our' },
+            { prompt: 'Is this ___ mother’s phone?', cue: 'you', ans: ['your'], hint: 'your' },
+            { prompt: 'My sister has a cat. ___ name is Luna.', cue: 'it', ans: ['Its'], hint: 'Its' },
+            { prompt: 'This is ___ husband, Alex.', cue: 'she', ans: ['her'], hint: 'her' }
+          ],
+          stage3: [
+            { prompt: 'My father’s brother is my ___.', ans: ['uncle'], hint: 'uncle' },
+            { prompt: 'This watch is not cheap. It is very ___.', ans: ['expensive'], hint: 'expensive' },
+            { prompt: 'I have two children. ___ names are Emma and Leo.', ans: ['Their'], hint: 'Their' },
+            { prompt: 'Sarah is ___ wife. (жена Джона — John)', ans: ["John's"], hint: "John's" }
+          ],
+          stage4: [
+            { words: ['a', 'have', 'They', 'house', 'big', '.'], ans: 'They have a big house.' },
+            { words: ['sister', 'My', 'is', 'doctor', 'a', '.'], ans: 'My sister is a doctor.' },
+            { words: ['is', 'car', 'expensive', 'His', 'very', '.'], ans: 'His car is very expensive.' }
+          ],
+          stage5: [
+            { ru: 'Это машина моего мужа.', cue: 'This / my husband / car', ans: ["This is my husband's car.", "This's my husband's car."], model: "This is my husband's car." },
+            { ru: 'У них две красивые дочери.', cue: 'They / two / beautiful / daughters', ans: ['They have two beautiful daughters.'], model: 'They have two beautiful daughters.' },
+            { ru: 'Её глаза голубые, а волосы длинные.', cue: 'Her eyes / blue / her hair / long', ans: ['Her eyes are blue and her hair is long.', 'Her eyes are blue, and her hair is long.'], model: 'Her eyes are blue and her hair is long.' }
+          ]
+        },
+        quiz: [
+          { q: 'Как переводится "my wife\'s parents"?', options: ['Родители моего мужа', 'Родители моей жены', 'Мои родители'], ans: 1, exp: 'Wife — жена, wife’s parents — родители жены.' },
+          { q: 'Какое слово является антонимом к слову "expensive" (дорогой)?', options: ['slow', 'cheap', 'short'], ans: 1, exp: 'Expensive (дорогой) ↔ cheap (дешёвый).' },
+          { q: 'Выбери грамматически верное предложение:', options: ['She has a black cat.', 'She has a cat black.', 'She has blacks cats.'], ans: 0, exp: 'Прилагательное black стоит перед существительным cat.' },
+          { q: 'Замени выделенные слова местоимением: "Look at Anna and Tom\'s house!"', options: ['Look at her house!', 'Look at our house!', 'Look at their house!'], ans: 2, exp: 'Anna and Tom = they → their house.' },
+          { q: 'Как по-английски «сын и дочь»?', options: ['brother and sister', 'son and daughter', 'husband and wife'], ans: 1, exp: 'Son — сын, daughter — дочь.' }
+        ],
+        speaking: {
+          questions: [
+            { en: 'Tell me about your family. Do you have brothers, sisters, or children?', ru: 'Расскажите о своей семье. У вас есть братья, сёстры или дети?' },
+            { en: 'What is your friend or partner like? Describe them in 2–3 sentences.', ru: 'Какой ваш друг или партнёр? Опишите его/её в 2–3 предложениях.' },
+            { en: 'What colour is your phone, your bag, and your favourite coat?', ru: 'Какого цвета ваш телефон, ваша сумка и любимое пальто?' }
+          ],
+          templates: [
+            { en: 'I have a small / big family. My [husband/sister/mother] is [name].', ru: 'У меня маленькая / большая семья. Моего [мужа/сестру/маму] зовут...' },
+            { en: 'My friend is very friendly and tall. She has dark hair.', ru: 'Моя подруга очень дружелюбная и высокая. У неё тёмные волосы.' },
+            { en: 'My phone is black, and my favourite coat is beige.', ru: 'Мой телефон чёрный, а моё любимое пальто бежевое.' }
+          ]
+        }
+      },
+
+      {
+        id: 5,
+        title: 'Present Simple (I, you, we, they), Food & Telling Time',
+        units: 'Units 5A–5B + Practical English 3',
+        components: '(Present Simple +, –, ? для I/you/we/they; еда и напитки, базовые глаголы live/work/have/speak, время What time is it?)',
+        grammarRuleTitle: 'Памятка: Present Simple (I, you, we, they) и время',
+        grammarRuleHtml: `
+          <ul>
+            <li><strong>Present Simple</strong> описывает регулярные действия, привычки и факты о нашей жизни:</li>
+            <li><strong>Утверждение (+):</strong> начальная форма глагола без <em>to</em> → <em>I live in Moscow. We drink coffee every morning.</em></li>
+            <li><strong>Отрицание (–):</strong> добавляем <strong>don't</strong> (do not) → <em>I don't eat meat. They don't speak French.</em></li>
+            <li><strong>Вопрос (?):</strong> ставим <strong>Do</strong> перед подлежащим → <em>Do you like tea? Where do you work?</em></li>
+            <li><strong>Время (What time is it?):</strong> <em>It's three o'clock</em> (3:00), <em>It's half past six</em> (6:30), <em>It's quarter past/to...</em> (четверть после / без четверти).</li>
+          </ul>
+        `,
+        vocab: [
+          { en: 'have breakfast / lunch / dinner', cue: 'приёмы пищи', ru: 'завтракать / обедать / ужинать' },
+          { en: 'bread / butter / cheese', cue: 'еда', ru: 'хлеб / сливочное масло / сыр' },
+          { en: 'vegetables / fruit / salad', cue: 'еда', ru: 'овощи / фрукты / салат' },
+          { en: 'live in a flat / house', cue: 'глагол + фраза', ru: 'жить в квартире / в доме' },
+          { en: 'work in an office', cue: 'глагол + фраза', ru: 'работать в офисе' },
+          { en: 'speak English', cue: 'глагол + фраза', ru: 'говорить по-английски' },
+          { en: 'What time is it?', cue: 'время', ru: 'Который час? / Сколько времени?' },
+          { en: 'half past seven', cue: 'время (7:30)', ru: 'половина восьмого (7:30)' },
+          { en: 'quarter to nine', cue: 'время (8:45)', ru: 'без четверти девять (8:45)' }
+        ],
+        dialogue: {
+          title: 'Lunch Break at the Office (Обеденный перерыв)',
+          lines: [
+            { sp: 'Ben', en: 'Excuse me, Anna, what time is it?', ru: 'Извини, Анна, который сейчас час?' },
+            { sp: 'Anna', en: 'It is quarter past one. Time for lunch!', ru: 'Сейчас четверть второго (1:15). Пора обедать!' },
+            { sp: 'Ben', en: 'Great! Do you usually have lunch in the café downstairs?', ru: 'Отлично! Ты обычно обедаешь в кафе внизу?' },
+            { sp: 'Anna', en: 'No, I don’t. I usually bring salad and pasta from home. What about you?', ru: 'Нет. Я обычно приношу салат и пасту из дома. А ты?' },
+            { sp: 'Ben', en: 'I often eat at the Italian restaurant across the street. Do you want to join me today?', ru: 'Я часто ем в итальянском ресторане через дорогу. Хочешь пойти со мной сегодня?' },
+            { sp: 'Anna', en: 'Yes, why not! I love Italian food, and I want a good espresso.', ru: 'Да, почему бы и нет! Я обожаю итальянскую еду и хочу хороший эспрессо.' }
+          ],
+          questions: [
+            { q: '1. Который час в начале диалога?', options: ['1:15 (quarter past one)', '1:30 (half past one)', '12:45 (quarter to one)'], ans: 0, exp: 'Anna: "It is quarter past one."' },
+            { q: '2. Где обычно обедает Анна?', options: ['В итальянском ресторане', 'В кафе внизу', 'Ест еду, принесённую из дома'], ans: 2, exp: 'Anna: "I usually bring salad and pasta from home."' },
+            { q: '3. Куда коллеги идут обедать сегодня?', options: ['В итальянский ресторан', 'В парк', 'Домой к Анне'], ans: 0, exp: 'Анна соглашается пойти с Беном в итальянский ресторан.' }
+          ]
+        },
+        grammar: {
+          stage1: [
+            { q: 'I ___ coffee in the morning, I prefer green tea.', options: ["don't drink", "doesn't drink", 'not drink'], ans: "don't drink", exp: 'Для I в отрицании Present Simple используется don’t + глагол.' },
+            { q: '___ you live near the city centre?', options: ['Are', 'Do', 'Does'], ans: 'Do', exp: 'Для вопросов с глаголом действия (live) и местоимением you нужен вспомогательный глагол Do.' },
+            { q: 'We ___ two children and a dog.', options: ['has', 'have', 'having'], ans: 'have', exp: 'С местоимением we используется форма have.' },
+            { q: 'What time ___ they have dinner?', options: ['do', 'are', 'does'], ans: 'do', exp: 'В вопросе со словом they ставим do.' }
+          ],
+          stage2: [
+            { prompt: 'They ___ in a big flat in London.', cue: 'live', ans: ['live'], hint: 'live' },
+            { prompt: 'We ___ meat. We are vegetarians.', cue: 'not / eat', ans: ["don't eat", 'do not eat'], hint: "don't eat" },
+            { prompt: '___ you speak Spanish?', cue: 'do', ans: ['Do'], hint: 'Do' },
+            { prompt: 'I ___ breakfast at eight o’clock.', cue: 'have', ans: ['have'], hint: 'have' }
+          ],
+          stage3: [
+            { prompt: 'Where ___ you work? — I work in a bank.', ans: ['do'], hint: 'do' },
+            { prompt: 'No, I ___ like fish, sorry.', ans: ["don't", 'do not'], hint: "don't" },
+            { prompt: 'What ___ is it? — It’s half past ten.', ans: ['time'], hint: 'time' },
+            { prompt: 'My friends ___ English very well.', ans: ['speak'], hint: 'speak' }
+          ],
+          stage4: [
+            { words: ['you', 'Do', 'coffee', 'drink', 'morning?', 'the', 'in'], ans: 'Do you drink coffee in the morning?' },
+            { words: ['do', 'We', 'not', 'watch', 'TV', '.'], ans: 'We do not watch TV.' },
+            { words: ['time', 'What', 'have', 'you', 'do', 'lunch', '?'], ans: 'What time do you have lunch?' }
+          ],
+          stage5: [
+            { ru: 'Я не ем сахар.', cue: 'I / not / eat / sugar', ans: ["I don't eat sugar.", 'I do not eat sugar.'], model: "I don't eat sugar." },
+            { ru: 'Вы живёте в доме или в квартире?', cue: 'Do you live / house / flat', ans: ['Do you live in a house or a flat?', 'Do you live in a house or in a flat?'], model: 'Do you live in a house or a flat?' },
+            { ru: 'Сейчас половина девятого.', cue: 'It / half past eight', ans: ["It's half past eight.", 'It is half past eight.'], model: "It's half past eight." }
+          ]
+        },
+        quiz: [
+          { q: 'Как сказать по-английски «7:30»?', options: ['half past seven', 'half to seven', 'quarter past seven'], ans: 0, exp: 'Half past seven = половина после семи = 7:30.' },
+          { q: 'Выбери правильный вопрос:', options: ['Are you work in an office?', 'Do you work in an office?', 'You work in an office?'], ans: 1, exp: 'Work — смысловой глагол, поэтому вопрос строится через Do.' },
+          { q: 'Что означает "have breakfast"?', options: ['готовить ужин', 'завтракать', 'обедать'], ans: 1, exp: 'Breakfast — завтрак, lunch — обед, dinner — ужин.' },
+          { q: 'Выбери правильное отрицание:', options: ["They don't speak German.", "They not speak German.", "They aren't speak German."], ans: 0, exp: 'Отрицание в Present Simple для they: don’t + глагол.' },
+          { q: 'Какое слово лишнее в ряду?', options: ['cheese', 'butter', 'quarter'], ans: 2, exp: 'Cheese (сыр) и butter (масло) — еда, а quarter — четверть (время).' }
+        ],
+        speaking: {
+          questions: [
+            { en: 'What do you usually have for breakfast?', ru: 'Что вы обычно едите и пьёте на завтрак?' },
+            { en: 'Do you live in a house or in a flat? Where do you work or study?', ru: 'Вы живёте в доме или в квартире? Где вы работаете или учитесь?' },
+            { en: 'What time do you usually have lunch and dinner?', ru: 'В какое время вы обычно обедаете и ужинаете?' }
+          ],
+          templates: [
+            { en: 'For breakfast, I usually have eggs, toast, and coffee with milk.', ru: 'На завтрак я обычно ем яйца, тост и кофе с молоком.' },
+            { en: 'I live in a flat in [City]. I work in an office / from home.', ru: 'Я живу в квартире в [город]. Я работаю в офисе / из дома.' },
+            { en: 'I usually have lunch at one o’clock and dinner at half past seven.', ru: 'Обычно я обедаю в час дня, а ужинаю в половине восьмого.' }
+          ]
+        }
+      },
+
+      {
+        id: 6,
+        title: 'Present Simple (he, she, it), Jobs & Daily Routine',
+        units: 'Units 6A–6B',
+        components: '(Present Simple для he/she/it, окончания -s/-es, наречия частотности always/usually/sometimes/never; профессии, места работы и распорядок дня)',
+        grammarRuleTitle: 'Памятка: Present Simple для he, she, it и наречия частотности',
+        grammarRuleHtml: `
+          <ul>
+            <li><strong>Утверждение (+) для he / she / it:</strong> к глаголу добавляем <strong>-s</strong> или <strong>-es</strong>:<br/>
+              <em>He works in a hospital. She watches TV.</em><br/>
+              Особые формы: <strong>have → has</strong>, <strong>go → goes</strong>, <strong>do → does</strong>.</li>
+            <li><strong>Отрицание (–):</strong> используем <strong>doesn't</strong> + начальный глагол (уже БЕЗ -s!): <em>She doesn't work on Sundays.</em></li>
+            <li><strong>Вопрос (?):</strong> ставим <strong>Does</strong> в начало: <em>Does he like his job? What time does she get up?</em></li>
+            <li><strong>Наречия частотности:</strong> <em>always</em> (100%), <em>usually</em> (80%), <em>sometimes</em> (40%), <em>never</em> (0%). Ставятся <strong>перед</strong> основным глаголом (<em>I always get up at 7</em>), но <strong>после</strong> глагола <em>be</em> (<em>She is never late</em>).</li>
+          </ul>
+        `,
+        vocab: [
+          { en: 'a nurse / a doctor', cue: 'профессии', ru: 'медсестра / врач' },
+          { en: 'a teacher / a lawyer', cue: 'профессии', ru: 'учитель / юрист' },
+          { en: 'a shop assistant / a waiter', cue: 'профессии', ru: 'продавец-консультант / официант' },
+          { en: 'get up / wake up', cue: 'распорядок дня', ru: 'вставать с постели / просыпаться' },
+          { en: 'take a shower / get dressed', cue: 'распорядок дня', ru: 'принимать душ / одеваться' },
+          { en: 'go to work / finish work', cue: 'распорядок дня', ru: 'идти на работу / заканчивать работу' },
+          { en: 'go to bed', cue: 'распорядок дня', ru: 'ложиться спать' },
+          { en: 'always / usually', cue: 'наречия', ru: 'всегда / обычно' },
+          { en: 'sometimes / never', cue: 'наречия', ru: 'иногда / никогда' }
+        ],
+        dialogue: {
+          title: 'Talking About a Partner’s Job (Разговор о работе)',
+          lines: [
+            { sp: 'Kate', en: 'What does your husband do, Olga?', ru: 'Кем работает твой муж, Ольга?' },
+            { sp: 'Olga', en: 'He is a pilot. He works for an international airline.', ru: 'Он пилот. Он работает в международной авиакомпании.' },
+            { sp: 'Kate', en: 'Wow, that’s an exciting job! Does he work at weekends?', ru: 'Вау, какая увлекательная работа! Он работает по выходным?' },
+            { sp: 'Olga', en: 'Yes, sometimes. His schedule is different every week.', ru: 'Да, иногда. Его расписание каждую неделю разное.' },
+            { sp: 'Kate', en: 'What time does he usually get up when he has a morning flight?', ru: 'Во сколько он обычно встаёт, когда у него утренний рейс?' },
+            { sp: 'Olga', en: 'He usually gets up at four o’clock in the morning! And he never drinks coffee before a flight, only tea.', ru: 'Обычно он встаёт в четыре утра! И он никогда не пьёт кофе перед полётом, только чай.' }
+          ],
+          questions: [
+            { q: '1. Кем работает муж Ольги?', options: ['Врачом', 'Пилотом', 'Юристом'], ans: 1, exp: 'Olga: "He is a pilot."' },
+            { q: '2. Во сколько он встаёт перед утренним рейсом?', options: ['В 4:00 утра', 'В 6:00 утра', 'В 7:30 утра'], ans: 0, exp: 'Olga: "He usually gets up at four o’clock in the morning!"' },
+            { q: '3. Что он пьёт перед полётом?', options: ['Только кофе', 'Только воду', 'Только чай'], ans: 2, exp: 'В диалоге: "he never drinks coffee before a flight, only tea."' }
+          ]
+        },
+        grammar: {
+          stage1: [
+            { q: 'My sister ___ in a big hospital.', options: ['work', 'works', 'working'], ans: 'works', exp: 'My sister = she → добавляем окончание -s: works.' },
+            { q: '___ your father speak English?', options: ['Do', 'Does', 'Is'], ans: 'Does', exp: 'В вопросе с he (your father) используется Does.' },
+            { q: 'He ___ breakfast at home; he eats at a café.', options: ["don't have", "doesn't has", "doesn't have"], ans: "doesn't have", exp: 'После doesn’t глагол стоит в начальной форме have.' },
+            { q: 'Выбери правильный порядок слов:', options: ['She gets up always at 7.', 'She always gets up at 7.', 'Always she gets up at 7.'], ans: 'She always gets up at 7.', exp: 'Наречие always ставится перед основным глаголом gets up.' }
+          ],
+          stage2: [
+            { prompt: 'Maria ___ to the gym every Tuesday.', cue: 'go', ans: ['goes'], hint: 'goes' },
+            { prompt: 'My brother ___ two cats.', cue: 'have', ans: ['has'], hint: 'has' },
+            { prompt: 'Tom ___ TV in the evening. He reads books.', cue: 'not / watch', ans: ["doesn't watch", 'does not watch'], hint: "doesn't watch" },
+            { prompt: 'What time ___ she finish work?', cue: 'do / does', ans: ['does'], hint: 'does' }
+          ],
+          stage3: [
+            { prompt: 'He is a teacher. He ___ in a school.', ans: ['works', 'teaches'], hint: 'works' },
+            { prompt: '___ your mother like cooking? — Yes, she loves it!', ans: ['Does'], hint: 'Does' },
+            { prompt: 'She ___ drinks alcohol; she prefers juice. (никогда)', ans: ['never'], hint: 'never' },
+            { prompt: 'Paul ___ work at six o’clock and goes home.', ans: ['finishes'], hint: 'finishes' }
+          ],
+          stage4: [
+            { words: ['does', 'What', 'brother', 'your', 'do', '?'], ans: 'What does your brother do?' },
+            { words: ['never', 'She', 'is', 'late', 'work', 'for', '.'], ans: 'She is never late for work.' },
+            { words: ['at', 'gets', 'He', 'usually', 'up', 'seven', '.'], ans: 'He usually gets up at seven.' }
+          ],
+          stage5: [
+            { ru: 'Она работает в офисе.', cue: 'She / work / in an office', ans: ['She works in an office.'], model: 'She works in an office.' },
+            { ru: 'Он не пьёт кофе по вечерам.', cue: 'He / not / drink / coffee / in the evening', ans: ["He doesn't drink coffee in the evening.", 'He does not drink coffee in the evening.'], model: "He doesn't drink coffee in the evening." },
+            { ru: 'Во сколько она ложится спать?', cue: 'What time / she / go to bed', ans: ['What time does she go to bed?'], model: 'What time does she go to bed?' }
+          ]
+        },
+        quiz: [
+          { q: 'Как правильно перевести вопрос «Кем вы работаете?»', options: ['What do you do?', 'Where do you do?', 'Who do you do?'], ans: 0, exp: '"What do you do?" — стандартный вопрос о профессии.' },
+          { q: 'Какая форма глагола "have" нужна для "she"?', options: ['haves', 'has', 'have'], ans: 1, exp: 'Исключение: I have → she has.' },
+          { q: 'Куда ставится наречие "usually" в предложении с глаголом "be"?', options: ['Перед be (He usually is tired)', 'После be (He is usually tired)', 'В самый конец'], ans: 1, exp: 'После глагола be: He is usually tired / She is never late.' },
+          { q: 'Выбери правильный перевод «принимать душ»:', options: ['make a shower', 'take a shower', 'do a shower'], ans: 1, exp: 'Устойчивое выражение: take a shower (или have a shower).' },
+          { q: 'Найди ошибку в предложении: "Does she likes her job?"', options: ['Нужно Do вместо Does', 'Нужно like без -s после Does', 'Ошибки нет'], ans: 1, exp: 'После вспомогательного Does окончание -s у глагола убирается: Does she like...' }
+        ],
+        speaking: {
+          questions: [
+            { en: 'What do you do? Where do you work, and do you like your job?', ru: 'Кем вы работаете? Где вы работаете и нравится ли вам ваша работа?' },
+            { en: 'Describe your typical weekday morning. What time do you get up?', ru: 'Опишите ваше обычное утро в будний день. Во сколько вы встаёте?' },
+            { en: 'What do you usually do in the evening after work?', ru: 'Что вы обычно делаете вечером после работы?' }
+          ],
+          templates: [
+            { en: 'I am a [job/manager/designer]. I work in [company/office]. I really like my job.', ru: 'Я [профессия]. Я работаю в [компания/офис]. Мне очень нравится моя работа.' },
+            { en: 'On weekdays, I usually get up at [7:30]. Then I take a shower and have breakfast.', ru: 'По будням я обычно встаю в [7:30]. Потом я принимаю душ и завтракаю.' },
+            { en: 'In the evening, I sometimes watch a series, read a book, or go for a walk.', ru: 'Вечером я иногда смотрю сериал, читаю книгу или иду гулять.' }
+          ]
+        }
+      },
+
+      {
+        id: 7,
+        title: 'Question Word Order, Free Time & Dates',
+        units: 'Units 7A–7B + Practical English 4',
+        components: '(порядок слов в вопросах с be и Present Simple, повелительное наклонение, объектные местоимения me/him/her/them; спорт, отдых, кино, месяцы и даты)',
+        grammarRuleTitle: 'Памятка: Порядок слов в вопросах, объектные местоимения и даты',
+        grammarRuleHtml: `
+          <ul>
+            <li><strong>Порядок слов в вопросах (правило ASI / QuASI):</strong><br/>
+              Вопросительное слово (<em>Where / When / What</em>) + Вспомогательный глагол (<em>do / does / am / is / are</em>) + Подлежащее + Глагол:<br/>
+              <em>Where <strong>do you live</strong>? What kind of films <strong>does she like</strong>?</em></li>
+            <li><strong>Объектные местоимения (кого? кому?):</strong><br/>
+              I → <strong>me</strong>, you → <strong>you</strong>, he → <strong>him</strong>, she → <strong>her</strong>, it → <strong>it</strong>, we → <strong>us</strong>, they → <strong>them</strong>.<br/>
+              Пример: <em>I love this song. Listen to <strong>it</strong>! Do you know <strong>him</strong>?</em></li>
+            <li><strong>Даты:</strong> пишем <em>15th May</em> или <em>May 15</em>, а говорим <strong>the fifteenth of May</strong> (используем порядковые числительные: <em>first, second, third, fourth, fifth...</em>).</li>
+          </ul>
+        `,
+        vocab: [
+          { en: 'go to the cinema / theatre', cue: 'свободное время', ru: 'ходить в кино / в театр' },
+          { en: 'do sport / play tennis', cue: 'спорт', ru: 'заниматься спортом / играть в теннис' },
+          { en: 'go for a walk', cue: 'отдых', ru: 'идти на прогулку' },
+          { en: 'meet friends', cue: 'отдых', ru: 'встречаться с друзьями' },
+          { en: 'comedies / action films / dramas', cue: 'жанры кино', ru: 'комедии / боевики / драмы' },
+          { en: 'January / February / August', cue: 'месяцы', ru: 'январь / февраль / август' },
+          { en: 'first / second / third', cue: 'порядковые числа', ru: 'первый (1st) / второй (2nd) / третий (3rd)' },
+          { en: 'When is your birthday?', cue: 'вопрос о дате', ru: 'Когда у тебя день рождения?' },
+          { en: 'Close the door / Don’t worry', cue: 'повелительное наклонение', ru: 'Закрой дверь / Не волнуйся' }
+        ],
+        dialogue: {
+          title: 'Buying Cinema Tickets (Покупка билетов в кино)',
+          lines: [
+            { sp: 'Clerk', en: 'Good afternoon. How can I help you?', ru: 'Добрый день. Чем могу помочь?' },
+            { sp: 'Liam', en: 'Hello. Two tickets for the new comedy tonight, please.', ru: 'Здравствуйте. Два билета на новую комедию сегодня вечером, пожалуйста.' },
+            { sp: 'Clerk', en: 'Sure. What time do you want to see it? We have shows at 6:30 and 9:15.', ru: 'Конечно. Во сколько вы хотите её посмотреть? У нас есть сеансы в 6:30 и 9:15.' },
+            { sp: 'Liam', en: 'At half past six, please. Where are the seats?', ru: 'В половине седьмого, пожалуйста. Где находятся места?' },
+            { sp: 'Clerk', en: 'Row G, seats 10 and 11. They are right in the middle.', ru: 'Ряд G, места 10 и 11. Они прямо посередине.' },
+            { sp: 'Liam', en: 'Perfect! Also, what is the date of the film festival next month?', ru: 'Идеально! А какого числа кинофестиваль в следующем месяце?' },
+            { sp: 'Clerk', en: 'It starts on the twelfth of October. Here are your tickets. Enjoy the film!', ru: 'Он начинается двенадцатого октября. Вот ваши билеты. Приятного просмотра!' }
+          ],
+          questions: [
+            { q: '1. На какой жанр фильма Лиам покупает билеты?', options: ['На боевик', 'На комедию', 'На драму'], ans: 1, exp: 'Liam: "Two tickets for the new comedy tonight, please."' },
+            { q: '2. На какое время он выбрал сеанс?', options: ['На 18:30 (half past six)', 'На 21:15', 'На 19:00'], ans: 0, exp: 'Liam: "At half past six, please."' },
+            { q: '3. Когда начинается кинофестиваль?', options: ['2 октября', '12 октября (the twelfth of October)', '20 октября'], ans: 1, exp: 'Clerk: "It starts on the twelfth of October."' }
+          ]
+        },
+        grammar: {
+          stage1: [
+            { q: 'Where ___ your friends live?', options: ['are', 'do', 'does'], ans: 'do', exp: 'Your friends = they → вспомогательный глагол do.' },
+            { q: 'She is a great actress. I really like ___.', options: ['she', 'her', 'him'], ans: 'her', exp: 'Объектное местоимение для she — her (нравится кто? она → её).' },
+            { q: '___ open the window, it is very cold today!', options: ["Doesn't", "Not", "Don't"], ans: "Don't", exp: 'Отрицательное повелительное наклонение всегда начинается с Don’t.' },
+            { q: 'My birthday is on the ___ of March.', options: ['three', 'third', 'thirty'], ans: 'third', exp: 'В датах используем порядковые числительные: the third (третьего).' }
+          ],
+          stage2: [
+            { prompt: 'We are lost. Please help ___!', cue: 'we', ans: ['us'], hint: 'us' },
+            { prompt: 'What kind of music ___ you like?', cue: 'do / does', ans: ['do'], hint: 'do' },
+            { prompt: 'I know those people, but I don’t remember ___.', cue: 'they', ans: ['them'], hint: 'them' },
+            { prompt: 'Today is the ___ of July. (1-е число)', cue: 'one', ans: ['first', '1st'], hint: 'first' }
+          ],
+          stage3: [
+            { prompt: 'Call ___ later! I am busy right now. (позвони мне)', ans: ['me'], hint: 'me' },
+            { prompt: '___ does the concert start? — At eight o’clock.', ans: ['When', 'What time'], hint: 'What time' },
+            { prompt: 'He is my favourite singer. Do you listen to ___?', ans: ['him'], hint: 'him' },
+            { prompt: 'Christmas Day is on the twenty-fifth of ___.', ans: ['December'], hint: 'December' }
+          ],
+          stage4: [
+            { words: ['do', 'What', 'you', 'do', 'weekends?', 'at'], ans: 'What do you do at weekends?' },
+            { words: ['film', 'that', 'watch', "Don't", '—', 'boring!', "it's"], ans: "Don't watch that film — it's boring!" },
+            { words: ['is', 'When', 'birthday', 'your', '?'], ans: 'When is your birthday?' }
+          ],
+          stage5: [
+            { ru: 'Мой день рождения второго апреля.', cue: 'My birthday / on / second / April', ans: ['My birthday is on the second of April.', 'My birthday is on April second.', 'My birthday is on April 2nd.', 'My birthday is on the 2nd of April.'], model: 'My birthday is on the second of April.' },
+            { ru: 'Какие фильмы она любит?', cue: 'What kind of films / she / like', ans: ['What kind of films does she like?', 'What films does she like?'], model: 'What kind of films does she like?' },
+            { ru: 'Посмотри на них! Они такие счастливые.', cue: 'Look at / them / They / so happy', ans: ['Look at them! They are so happy.', "Look at them! They're so happy."], model: 'Look at them! They are so happy.' }
+          ]
+        },
+        quiz: [
+          { q: 'Выбери правильный порядок слов в вопросе:', options: ['Where you go at weekends?', 'Where do you go at weekends?', 'Where does you go at weekends?'], ans: 1, exp: 'Вопросительное слово + do + подлежащее + глагол.' },
+          { q: 'Как по-английски «первый, второй, третий»?', options: ['one, two, three', 'first, second, third', 'first, twoth, threeth'], ans: 1, exp: 'Порядковые исключения: 1st — first, 2nd — second, 3rd — third.' },
+          { q: 'Замени слово "my sister" объектным местоимением: "I call my sister every day."', options: ['I call she every day.', 'I call her every day.', 'I call him every day.'], ans: 1, exp: 'Объектная форма от she — her.' },
+          { q: 'Как попросить человека не фотографировать?', options: ["Don't take photos!", "Not take photos!", "No taking photos!"], ans: 0, exp: 'Повелительное наклонение в отрицании: Don’t + глагол.' },
+          { q: 'Какой месяц идёт после July?', options: ['June', 'August', 'September'], ans: 1, exp: 'June (июнь) → July (июль) → August (август).' }
+        ],
+        speaking: {
+          questions: [
+            { en: 'What do you like to do in your free time?', ru: 'Что вы любите делать в свободное время?' },
+            { en: 'What kind of films do you like? Who is your favourite actor or actress?', ru: 'Какие фильмы вам нравятся? Кто ваш любимый актёр или актриса?' },
+            { en: 'When is your birthday, and how do you usually celebrate it?', ru: 'Когда у вас день рождения и как вы обычно его празднуете?' }
+          ],
+          templates: [
+            { en: 'In my free time, I usually meet friends, go for a walk, or do sport.', ru: 'В свободное время я обычно встречаюсь с друзьями, гуляю или занимаюсь спортом.' },
+            { en: 'I really like comedies and dramas. My favourite actor is [Name].', ru: 'Мне очень нравятся комедии и драмы. Мой любимый актёр — [Имя].' },
+            { en: 'My birthday is on the [date] of [Month]. I usually have dinner with my family.', ru: 'Мой день рождения [число] [месяца]. Обычно я ужинаю с семьёй.' }
+          ]
+        }
+      },
+
+      {
+        id: 8,
+        title: 'Abilities (can / can\'t) & Hobbies (like + -ing)',
+        units: 'Units 8A–8B',
+        components: '(модальный глагол can / can\'t, конструкции like / love / hate + глагол с -ing; глаголы действий, парковка, вождение и хобби)',
+        grammarRuleTitle: 'Памятка: Модальный глагол can / can\'t и глаголы с -ing',
+        grammarRuleHtml: `
+          <ul>
+            <li><strong>can / can't</strong> выражает умение (могу, умею) или разрешение (можно):<br/>
+              1. Форма <strong>одинаковая</strong> для всех лиц (без -s для he/she!): <em>She <strong>can</strong> drive. He <strong>can't</strong> swim.</em><br/>
+              2. После <em>can</em> идёт чистый глагол без <em>to</em>: <em>I can speak English</em> (не <s>I can to speak</s>).<br/>
+              3. Вопрос: <em><strong>Can</strong> you park here? — Yes, I can. / No, I can't.</em></li>
+            <li><strong>like / love / hate + глагол с -ing:</strong><br/>
+              Когда мы говорим о том, что нам нравится или не нравится делать вообще, к следующему глаголу добавляем <strong>-ing</strong>:<br/>
+              <em>I love <strong>travelling</strong>. She hates <strong>waiting</strong>. Do you like <strong>cooking</strong>?</em></li>
+          </ul>
+        `,
+        vocab: [
+          { en: 'park here / pay by card', cue: 'разрешения в городе', ru: 'парковаться здесь / платить картой' },
+          { en: 'drive a car', cue: 'умения', ru: 'водить машину' },
+          { en: 'swim / ski', cue: 'спорт', ru: 'плавать / кататься на лыжах' },
+          { en: 'take photos', cue: 'действия', ru: 'фотографировать' },
+          { en: 'use the internet / Wi-Fi', cue: 'технологии', ru: 'пользоваться интернетом / Wi-Fi' },
+          { en: 'cooking / baking', cue: 'хобби (-ing)', ru: 'готовка / выпечка' },
+          { en: 'travelling', cue: 'хобби (-ing)', ru: 'путешествия' },
+          { en: 'shopping / cycling', cue: 'хобби (-ing)', ru: 'шопинг / езда на велосипеде' },
+          { en: 'reading / painting', cue: 'хобби (-ing)', ru: 'чтение / рисование' }
+        ],
+        dialogue: {
+          title: 'Planning a Weekend Trip (Планируем поездку на выходные)',
+          lines: [
+            { sp: 'Emma', en: 'Let’s go to the mountains this weekend! Can you drive, Alex?', ru: 'Давай поедем в горы в эти выходные! Ты умеешь водить машину, Алекс?' },
+            { sp: 'Alex', en: 'Yes, I can, and I love driving! What about you? Can you ski?', ru: 'Да, умею, и я обожаю водить! А ты? Ты умеешь кататься на лыжах?' },
+            { sp: 'Emma', en: 'No, I can’t ski very well, so I prefer walking and taking photos.', ru: 'Нет, я не очень хорошо катаюсь на лыжах, поэтому я предпочитаю гулять и фотографировать.' },
+            { sp: 'Alex', en: 'That’s fine! Do you like cooking? We can rent a cabin with a kitchen.', ru: 'Это отлично! Тебе нравится готовить? Мы можем снять домик с кухней.' },
+            { sp: 'Emma', en: 'I hate cooking on holiday! Can we have dinner at a local café instead?', ru: 'Я терпеть не могу готовить в отпуске! Можем мы вместо этого ужинать в местном кафе?' },
+            { sp: 'Alex', en: 'Of course we can! Let’s book the cabin now.', ru: 'Конечно, можем! Давай забронируем домик прямо сейчас.' }
+          ],
+          questions: [
+            { q: '1. Умеет ли Алекс водить машину?', options: ['Нет, не умеет', 'Да, и он любит водить', 'Умеет, но не любит'], ans: 1, exp: 'Alex: "Yes, I can, and I love driving!"' },
+            { q: '2. Что Эмма предпочитает делать в горах вместо лыж?', options: ['Спать в отеле', 'Гулять и фотографировать', 'Готовить еду'], ans: 1, exp: 'Emma: "I prefer walking and taking photos."' },
+            { q: '3. Где они решают ужинать во время поездки?', options: ['Будут готовить сами', 'В местном кафе', 'Возьмут еду из дома'], ans: 1, exp: 'Эмма не любит готовить на отдыхе, и Алекс соглашается ходить в местное кафе.' }
+          ]
+        },
+        grammar: {
+          stage1: [
+            { q: 'Excuse me, ___ I park my car here?', options: ['can', 'do', 'am'], ans: 'can', exp: 'Для вопроса о разрешении («можно ли мне...») используем Can.' },
+            { q: 'My husband ___ speak three languages!', options: ['cans', 'can', 'can to'], ans: 'can', exp: 'После can не ставится ни -s, ни частица to.' },
+            { q: 'I love ___ to music in the car.', options: ['listen', 'listening', 'listens'], ans: 'listening', exp: 'После love / like / hate используем глагол с окончанием -ing.' },
+            { q: 'She hates ___ early on Sundays.', options: ['get up', 'getting up', 'gets up'], ans: 'getting up', exp: 'Get up → getting up (удваивается согласная t).' }
+          ],
+          stage2: [
+            { prompt: '___ you play the piano?', cue: 'can', ans: ['Can'], hint: 'Can' },
+            { prompt: 'Sorry, you ___ pay by card here. Cash only.', cue: 'can / not', ans: ["can't", 'cannot', 'can not'], hint: "can't" },
+            { prompt: 'Do you like ___ in the sea?', cue: 'swim', ans: ['swimming'], hint: 'swimming' },
+            { prompt: 'We love ___ new countries.', cue: 'visit', ans: ['visiting'], hint: 'visiting' }
+          ],
+          stage3: [
+            { prompt: 'Can you help me? — Yes, I ___.', ans: ['can'], hint: 'can' },
+            { prompt: 'I ___ drive, so I always take a taxi or the metro.', ans: ["can't", 'cannot', 'can not'], hint: "can't" },
+            { prompt: 'My friend loves ___ photos of nature.', ans: ['taking'], hint: 'taking' },
+            { prompt: 'She doesn’t like ___ for buses in the rain.', ans: ['waiting'], hint: 'waiting' }
+          ],
+          stage4: [
+            { words: ['here?', 'we', 'take', 'Can', 'photos'], ans: 'Can we take photos here?' },
+            { words: ['books', 'love', 'I', 'reading', 'evening.', 'the', 'in'], ans: 'I love reading books in the evening.' },
+            { words: ['very', 'swim', 'can', 'She', 'well', '.'], ans: 'She can swim very well.' }
+          ],
+          stage5: [
+            { ru: 'Я умею плавать, но не умею кататься на лыжах.', cue: 'I can swim / but / not / ski', ans: ["I can swim, but I can't ski.", "I can swim but I can't ski.", 'I can swim, but I cannot ski.'], model: "I can swim, but I can't ski." },
+            { ru: 'Можно здесь расплатиться картой?', cue: 'Can I / pay by card / here', ans: ['Can I pay by card here?', 'Can we pay by card here?'], model: 'Can I pay by card here?' },
+            { ru: 'Она обожает путешествовать и готовить.', cue: 'She loves / travel / cook', ans: ['She loves travelling and cooking.', 'She loves traveling and cooking.'], model: 'She loves travelling and cooking.' }
+          ]
+        },
+        quiz: [
+          { q: 'Выбери грамматически правильное предложение:', options: ['He cans drive very well.', 'He can drive very well.', 'He can to drive very well.'], ans: 1, exp: 'Can не принимает окончание -s и не требует частицы to.' },
+          { q: 'Как правильно образовать -ing форму от глагола "shop"?', options: ['shoping', 'shopping', 'shoppeing'], ans: 1, exp: 'Короткий глагол (согласная-гласная-согласная) удваивает последнюю букву: shopping.' },
+          { q: 'Что означает знак "No parking"?', options: ['You can park here.', "You can't park here.", 'You can pay here.'], ans: 1, exp: '"You can’t park here" — здесь нельзя парковаться.' },
+          { q: 'Как спросить «Тебе нравится готовить?»', options: ['Do you like cook?', 'Do you like cooking?', 'Are you like cooking?'], ans: 1, exp: 'Do you like + глагол с -ing (cooking).' },
+          { q: 'Выбери правильный краткий ответ на "Can you speak Italian?"', options: ["No, I don't.", "No, I can't.", "No, I'm not."], ans: 1, exp: 'Вопрос начинается с Can → ответ тоже с can / can’t.' }
+        ],
+        speaking: {
+          questions: [
+            { en: 'What things can you do well? Can you drive, swim, or cook?', ru: 'Что вы умеете делать хорошо? Умеете ли вы водить машину, плавать или готовить?' },
+            { en: 'What hobbies do you love doing at weekends?', ru: 'Какими хобби вы обожаете заниматься по выходным?' },
+            { en: 'What everyday things do you hate doing (e.g. cleaning, waiting, shopping)?', ru: 'Какие повседневные дела вы терпеть не можете делать (например, убираться, ждать, ходить по магазинам)?' }
+          ],
+          templates: [
+            { en: 'I can cook and swim very well, but I can’t ski.', ru: 'Я очень хорошо умею готовить и плавать, но не умею кататься на лыжах.' },
+            { en: 'At weekends, I love reading, travelling, and meeting my friends.', ru: 'По выходным я обожаю читать, путешествовать и встречаться с друзьями.' },
+            { en: 'I really hate waiting in queues and getting up early!', ru: 'Я правда не люблю стоять в очередях и рано вставать!' }
+          ]
+        }
+      },
+
+      {
+        id: 9,
+        title: 'Present Continuous vs. Present Simple, Travel & Clothes',
+        units: 'Units 9A–9B',
+        components: '(время Present Continuous, выбор между Present Continuous и Present Simple; путешествия, сборы в поездку и одежда)',
+        grammarRuleTitle: 'Памятка: Present Continuous vs. Present Simple',
+        grammarRuleHtml: `
+          <ul>
+            <li><strong>Present Continuous (настоящее длительное):</strong> действие происходит <strong>прямо сейчас</strong> (<em>now, at the moment, today</em>).<br/>
+              Формула: <strong>am / is / are + глагол с -ing</strong>.<br/>
+              <em>I'm packing my suitcase now. She is wearing a red dress today. What are you doing?</em></li>
+            <li><strong>Present Simple (настоящее простое):</strong> действие происходит <strong>вообще, регулярно</strong> (<em>usually, every day, always</em>).<br/>
+              <em>I usually wear jeans, but today I'm wearing a skirt.</em></li>
+            <li><strong>Одежда (clothes):</strong> некоторые слова всегда во множественном числе → <em>jeans, trousers, shorts, shoes, trainers</em> (используем с <em>are / these</em>).</li>
+          </ul>
+        `,
+        vocab: [
+          { en: 'pack a suitcase', cue: 'путешествия', ru: 'собирать чемодан' },
+          { en: 'book a flight / hotel', cue: 'путешествия', ru: 'бронировать авиарейс / отель' },
+          { en: 'wait at the airport', cue: 'путешествия', ru: 'ждать в аэропорту' },
+          { en: 'wear a coat / jacket', cue: 'одежда', ru: 'носить (быть одетым в) пальто / куртку' },
+          { en: 'a dress / a skirt', cue: 'одежда', ru: 'платье / юбка' },
+          { en: 'a shirt / a T-shirt / a sweater', cue: 'одежда', ru: 'рубашка / футболка / свитер' },
+          { en: 'jeans / trousers', cue: 'одежда (мн. ч.)', ru: 'джинсы / брюки' },
+          { en: 'shoes / trainers / boots', cue: 'обувь (мн. ч.)', ru: 'туфли / кроссовки / сапоги' },
+          { en: 'at the moment / right now', cue: 'слова-маркеры', ru: 'в данный момент / прямо сейчас' }
+        ],
+        dialogue: {
+          title: 'Calling from the Airport (Звонок из аэропорта)',
+          lines: [
+            { sp: 'Maria', en: 'Hi, Mom! I’m calling you from the airport. I’m waiting for my flight to Rome.', ru: 'Привет, мам! Я звоню тебе из аэропорта. Я жду свой рейс в Рим.' },
+            { sp: 'Mom', en: 'Oh, wonderful! Are you sitting in the café right now?', ru: 'О, чудесно! Ты сейчас сидишь в кафе?' },
+            { sp: 'Maria', en: 'Yes, I am. I’m drinking a cappuccino and reading my guidebook.', ru: 'Да. Я пью капучино и читаю свой путеводитель.' },
+            { sp: 'Mom', en: 'What is the weather like in Rome today? What are you wearing?', ru: 'Какая сегодня погода в Риме? Во что ты одета?' },
+            { sp: 'Maria', en: 'It is sunny and warm there! I usually wear a warm coat in Moscow, but today I’m wearing jeans, trainers, and a light jacket.', ru: 'Там солнечно и тепло! В Москве я обычно ношу тёплое пальто, но сегодня я в джинсах, кроссовках и лёгкой куртке.' },
+            { sp: 'Mom', en: 'Have a safe flight, sweetheart! Call me when you arrive at the hotel.', ru: 'Хорошего полёта, дорогая! Позвони мне, когда приедешь в отель.' }
+          ],
+          questions: [
+            { q: '1. Где сейчас находится Мария?', options: ['В отеле в Риме', 'В аэропорту', 'Дома в Москве'], ans: 1, exp: 'Maria: "I’m calling you from the airport."' },
+            { q: '2. Что она делает в данный момент?', options: ['Собирает чемодан', 'Пьёт капучино и читает путеводитель', 'Покупает билеты'], ans: 1, exp: 'Maria: "I’m drinking a cappuccino and reading my guidebook."' },
+            { q: '3. Во что Мария одета сегодня?', options: ['В платье и туфли', 'В тёплое пальто и сапоги', 'В джинсы, кроссовки и лёгкую куртку'], ans: 2, exp: 'В диалоге: "today I’m wearing jeans, trainers, and a light jacket."' }
+          ]
+        },
+        grammar: {
+          stage1: [
+            { q: 'Listen! Someone ___ the piano upstairs.', options: ['plays', 'is playing', 'playing'], ans: 'is playing', exp: 'Слово Listen! указывает на действие прямо сейчас → Present Continuous (is playing).' },
+            { q: 'She usually ___ jeans to work, but today she is wearing a dress.', options: ['wears', 'is wearing', 'wear'], ans: 'wears', exp: 'Usually (обычно) — регулярное действие → Present Simple (wears).' },
+            { q: 'What ___ you doing at the moment?', options: ['do', 'is', 'are'], ans: 'are', exp: 'В вопросе Present Continuous с you используем are.' },
+            { q: 'Look at Tom! He ___ a very nice blue suit.', options: ['wears', 'is wearing', 'are wearing'], ans: 'is wearing', exp: 'Look! (прямо сейчас) → is wearing.' }
+          ],
+          stage2: [
+            { prompt: 'I ___ my suitcase right now. My flight is tonight!', cue: 'pack', ans: ["am packing", "'m packing"], hint: "am packing" },
+            { prompt: 'They ___ in a hotel near the beach at the moment.', cue: 'stay', ans: ["are staying", "'re staying"], hint: "are staying" },
+            { prompt: 'He ___ TV right now; he is sleeping.', cue: 'not / watch', ans: ["isn't watching", 'is not watching'], hint: "isn't watching" },
+            { prompt: 'I usually ___ by train, not by plane.', cue: 'travel', ans: ['travel'], hint: 'travel' }
+          ],
+          stage3: [
+            { prompt: 'Where is Anna? — She ___ having a shower.', ans: ['is', "'s"], hint: 'is' },
+            { prompt: 'What ___ you wearing today?', ans: ['are'], hint: 'are' },
+            { prompt: 'We ___ working today because it is Sunday!', ans: ["aren't", 'are not'], hint: "aren't" },
+            { prompt: 'She always ___ a black bag to the office. (носит)', ans: ['carries', 'takes', 'has'], hint: 'takes' }
+          ],
+          stage4: [
+            { words: ['you', 'are', 'What', 'doing', 'now?', 'right'], ans: 'What are you doing right now?' },
+            { words: ['wearing', 'She', 'is', 'sweater', 'a', 'warm', '.'], ans: 'She is wearing a warm sweater.' },
+            { words: ['to', 'usually', 'wear', 'I', 'trainers', 'work', '.'], ans: 'I usually wear trainers to work.' }
+          ],
+          stage5: [
+            { ru: 'Я сейчас собираю свой чемодан.', cue: 'I / pack / my suitcase / now', ans: ["I'm packing my suitcase now.", 'I am packing my suitcase now.'], model: "I'm packing my suitcase now." },
+            { ru: 'Она сегодня одета в красное платье.', cue: 'She / wear / a red dress / today', ans: ["She's wearing a red dress today.", 'She is wearing a red dress today.'], model: "She's wearing a red dress today." },
+            { ru: 'Что ты делаешь в данный момент?', cue: 'What / you / do / at the moment', ans: ['What are you doing at the moment?'], model: 'What are you doing at the moment?' }
+          ]
+        },
+        quiz: [
+          { q: 'Какое время используется для действий, происходящих прямо сейчас?', options: ['Present Simple', 'Present Continuous', 'Imperative'], ans: 1, exp: 'Present Continuous (am/is/are + -ing) описывает действие в момент речи.' },
+          { q: 'Выбери правильный вариант: "Every day I ___ at 7, but today I ___ until 9."', options: ['get up / am sleeping', 'am getting up / sleep', 'get up / sleep'], ans: 0, exp: 'Every day → Present Simple (get up); today → Present Continuous (am sleeping).' },
+          { q: 'Какое слово одежды всегда употребляется во множественном числе?', options: ['sweater', 'jacket', 'trousers'], ans: 2, exp: 'Trousers (брюки), jeans (джинсы), shorts (шорты) — всегда мн. число.' },
+          { q: 'Как переводится фраза "book a flight"?', options: ['читать книгу в полёте', 'забронировать авиабилет / рейс', 'опоздать на самолёт'], ans: 1, exp: 'Book (глагол) — бронировать; flight — рейс.' },
+          { q: 'Найди правильный вопрос:', options: ['What are she doing?', 'What is she doing?', 'What does she doing?'], ans: 1, exp: 'С местоимением she в Present Continuous используется is: What is she doing?' }
+        ],
+        speaking: {
+          questions: [
+            { en: 'What are you wearing right now, and what are you doing at the moment?', ru: 'Во что вы сейчас одеты и что вы делаете в данный момент?' },
+            { en: 'What clothes do you usually wear at work, and what do you wear at weekends?', ru: 'Какую одежду вы обычно носите на работу, а какую — по выходным?' },
+            { en: 'When you pack a suitcase for a holiday, what clothes do you always take?', ru: 'Когда вы собираете чемодан в отпуск, какую одежду вы всегда берёте с собой?' }
+          ],
+          templates: [
+            { en: 'Right now, I am wearing jeans and a sweater, and I am practising English!', ru: 'Прямо сейчас я в джинсах и свитере, и я практикую английский!' },
+            { en: 'At work, I usually wear a shirt and trousers. At weekends, I wear jeans and trainers.', ru: 'На работе я обычно ношу рубашку и брюки. По выходным я ношу джинсы и кроссовки.' },
+            { en: 'When I pack my suitcase, I always take T-shirts, comfortable shoes, and a jacket.', ru: 'Когда я собираю чемодан, я всегда беру футболки, удобную обувь и куртку.' }
+          ]
+        }
+      }
+    ];
+
+    // =========================================================================
+    // 2. STATE MANAGEMENT & LOCALSTORAGE PERSISTENCE
+    // =========================================================================
+    const STORAGE_KEY = 'ef_beginner_revision_progress_v1';
+    let completedTasks = {};
+    let currentModuleId = null;
+    let speechRate = 1.0;
+    let dialoguePlaybackActive = false;
+    let dialoguePlaybackTimeout = null;
+    let builderStates = {};
+
+    function loadProgress() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) completedTasks = JSON.parse(raw) || {};
+      } catch (e) {
+        completedTasks = {};
+      }
+    }
+
+    function saveProgress() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(completedTasks));
+      } catch (e) {
+        // Ignore storage errors in restricted environments
+      }
+    }
+
+    function markTaskComplete(taskKey) {
+      if (!completedTasks[taskKey]) {
+        completedTasks[taskKey] = true;
+        saveProgress();
+        updateProgressUI();
+      }
+    }
+
+    function resetProgress() {
+      completedTasks = {};
+      saveProgress();
+      updateProgressUI();
+      if (currentModuleId !== null) {
+        openModule(currentModuleId);
+      }
+    }
+
+    function getModuleStats(mod) {
+      const total =
+        mod.dialogue.questions.length +
+        mod.grammar.stage1.length +
+        mod.grammar.stage2.length +
+        mod.grammar.stage3.length +
+        mod.grammar.stage4.length +
+        mod.grammar.stage5.length +
+        mod.quiz.length;
+
+      let done = 0;
+      const prefix = `m${mod.id}_`;
+      for (const key in completedTasks) {
+        if (key.startsWith(prefix) && completedTasks[key]) {
+          done++;
+        }
+      }
+      return { done, total, pct: total ? Math.round((done / total) * 100) : 0 };
+    }
+
+    function updateProgressUI() {
+      let totalAll = 0;
+      let doneAll = 0;
+
+      MODULES.forEach((mod) => {
+        const st = getModuleStats(mod);
+        totalAll += st.total;
+        doneAll += st.done;
+
+        const cardFill = document.getElementById(`mod-fill-${mod.id}`);
+        const cardPct = document.getElementById(`mod-pct-${mod.id}`);
+        if (cardFill) cardFill.style.width = `${st.pct}%`;
+        if (cardPct) cardPct.textContent = `${st.done}/${st.total}`;
+      });
+
+      const overallPct = totalAll ? Math.round((doneAll / totalAll) * 100) : 0;
+      const overallText = document.getElementById('overall-progress-text');
+      const overallFill = document.getElementById('overall-progress-fill');
+      if (overallText) overallText.textContent = `${overallPct}% (${doneAll} / ${totalAll} заданий)`;
+      if (overallFill) overallFill.style.width = `${overallPct}%`;
+
+      if (currentModuleId !== null) {
+        const activeMod = MODULES.find((m) => m.id === currentModuleId);
+        if (activeMod) {
+          const st = getModuleStats(activeMod);
+          const bannerPct = document.getElementById('active-mod-progress');
+          if (bannerPct) bannerPct.textContent = `Прогресс блока: ${st.done} из ${st.total} (${st.pct}%)`;
+        }
+      }
+    }
+
+    // =========================================================================
+    // 3. SPEECH SYNTHESIS (PRONUNCIATION & DIALOGUE PLAYER)
+    // =========================================================================
+    function setSpeechRate(rate) {
+      speechRate = rate;
+      document.getElementById('speed-1').classList.toggle('active', rate === 1.0);
+      document.getElementById('speed-075').classList.toggle('active', rate === 0.75);
+    }
+
+    function stopSpeech() {
+      dialoguePlaybackActive = false;
+      if (dialoguePlaybackTimeout) {
+        clearTimeout(dialoguePlaybackTimeout);
+        dialoguePlaybackTimeout = null;
+      }
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
+      document.querySelectorAll('.speaking').forEach((el) => el.classList.remove('speaking'));
+      document.querySelectorAll('.active-line').forEach((el) => el.classList.remove('active-line'));
+    }
+
+    function getPreferredEnglishVoice() {
+      if (!('speechSynthesis' in window)) return null;
+      const voices = window.speechSynthesis.getVoices();
+      return (
+        voices.find((v) => v.lang.includes('en-GB') && v.name.includes('Female')) ||
+        voices.find((v) => v.lang.includes('en-GB')) ||
+        voices.find((v) => v.lang.startsWith('en')) ||
+        null
+      );
+    }
+
+    function speakText(text, btnEl = null, pitch = 1.0, onEndCallback = null) {
+      if (!('speechSynthesis' in window)) {
+        if (onEndCallback) onEndCallback();
+        return;
+      }
+      window.speechSynthesis.cancel();
+      document.querySelectorAll('.speaking').forEach((el) => el.classList.remove('speaking'));
+
+      const utter = new SpeechSynthesisUtterance(text);
+      const voice = getPreferredEnglishVoice();
+      if (voice) utter.voice = voice;
+      utter.lang = 'en-GB';
+      utter.rate = speechRate;
+      utter.pitch = pitch;
+
+      if (btnEl) btnEl.classList.add('speaking');
+
+      utter.onend = () => {
+        if (btnEl) btnEl.classList.remove('speaking');
+        if (onEndCallback) onEndCallback();
+      };
+      utter.onerror = () => {
+        if (btnEl) btnEl.classList.remove('speaking');
+        if (onEndCallback) onEndCallback();
+      };
+
+      window.speechSynthesis.speak(utter);
+    }
+
+    function playFullDialogue(modId) {
+      const mod = MODULES.find((m) => m.id === modId);
+      if (!mod) return;
+
+      stopSpeech();
+      dialoguePlaybackActive = true;
+      let idx = 0;
+
+      function playNextLine() {
+        if (!dialoguePlaybackActive || idx >= mod.dialogue.lines.length) {
+          stopSpeech();
+          return;
+        }
+
+        document.querySelectorAll('.active-line').forEach((el) => el.classList.remove('active-line'));
+        const lineEl = document.getElementById(`dlg-line-${idx}`);
+        if (lineEl) lineEl.classList.add('active-line');
+
+        const line = mod.dialogue.lines[idx];
+        const pitch = idx % 2 === 0 ? 1.05 : 0.92;
+        idx++;
+
+        speakText(line.en, null, pitch, () => {
+          if (dialoguePlaybackActive) {
+            dialoguePlaybackTimeout = setTimeout(playNextLine, 350);
+          }
+        });
+      }
+
+      playNextLine();
+    }
+
+    // =========================================================================
+    // 4. SMART ANSWER NORMALIZATION & CHECKER
+    // =========================================================================
+    function normalizeAnswer(str) {
+      return str
+        .toLowerCase()
+        .replace(/[’‘`]/g, "'")
+        .replace(/[.,!?;:"()]/g, '')
+        .replace(/\bi'm\b/g, 'i am')
+        .replace(/\byou're\b/g, 'you are')
+        .replace(/\bhe's\b/g, 'he is')
+        .replace(/\bshe's\b/g, 'she is')
+        .replace(/\bit's\b/g, 'it is')
+        .replace(/\bwe're\b/g, 'we are')
+        .replace(/\bthey're\b/g, 'they are')
+        .replace(/\bisn't\b/g, 'is not')
+        .replace(/\baren't\b/g, 'are not')
+        .replace(/\bdon't\b/g, 'do not')
+        .replace(/\bdoesn't\b/g, 'does not')
+        .replace(/\bcan't\b/g, 'cannot')
+        .replace(/\bcan not\b/g, 'cannot')
+        .replace(/\bwhat's\b/g, 'what is')
+        .replace(/\bwhere's\b/g, 'where is')
+        .replace(/\bthat's\b/g, 'that is')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    function isCorrectAnswer(userInput, acceptedList) {
+      const normUser = normalizeAnswer(userInput);
+      if (!normUser) return false;
+      return acceptedList.some((acc) => normalizeAnswer(acc) === normUser);
+    }
+
+    // =========================================================================
+    // 5. RENDERING MAIN MENU & MODULE VIEWS
+    // =========================================================================
+    function escapeHtml(text) {
+      return String(text)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function renderMainMenu() {
+      const grid = document.getElementById('modules-grid');
+      grid.innerHTML = MODULES.map((mod) => {
+        const st = getModuleStats(mod);
+        return `
+          <article class="module-card" onclick="openModule(${mod.id})">
+            <div>
+              <div class="module-card-top">
+                <span class="mod-num-badge">Блок ${mod.id}</span>
+                <span class="mod-unit-badge">${escapeHtml(mod.units)}</span>
+              </div>
+              <h3 class="mod-card-title">${escapeHtml(mod.title)}</h3>
+              <p class="mod-card-components">${escapeHtml(mod.components)}</p>
+            </div>
+            <div class="mod-card-footer">
+              <div class="mini-progress">
+                <div class="mini-progress-label">
+                  <span>Прогресс</span>
+                  <span id="mod-pct-${mod.id}">${st.done}/${st.total}</span>
+                </div>
+                <div class="mini-track">
+                  <div class="mini-fill" id="mod-fill-${mod.id}" style="width: ${st.pct}%"></div>
+                </div>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm">Открыть →</button>
+            </div>
+          </article>
+        `;
+      }).join('');
+      updateProgressUI();
+    }
+
+    function showMainMenu() {
+      stopSpeech();
+      currentModuleId = null;
+      document.getElementById('module-view').classList.add('hidden');
+      document.getElementById('main-menu-view').classList.remove('hidden');
+      document.getElementById('back-to-menu-btn').classList.add('hidden');
+      renderMainMenu();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openModule(modId) {
+      stopSpeech();
+      const mod = MODULES.find((m) => m.id === modId);
+      if (!mod) return;
+
+      currentModuleId = modId;
+      builderStates = {};
+
+      document.getElementById('main-menu-view').classList.add('hidden');
+      document.getElementById('back-to-menu-btn').classList.remove('hidden');
+
+      const st = getModuleStats(mod);
+      const view = document.getElementById('module-view');
+
+      view.innerHTML = `
+        <!-- Module Header Banner -->
+        <div class="module-banner">
+          <div class="module-banner-meta">
+            <span class="mod-num-badge">Блок ${mod.id} из 9</span>
+            <span class="mod-unit-badge">${escapeHtml(mod.units)}</span>
+            <span class="mod-unit-badge" id="active-mod-progress">Прогресс блока: ${st.done} из ${st.total} (${st.pct}%)</span>
+          </div>
+          <h1 class="module-banner-title">${escapeHtml(mod.title)}</h1>
+          <p class="module-banner-sub">${escapeHtml(mod.components)}</p>
+        </div>
+
+        <!-- Sticky Sub-Navigation -->
+        <nav class="subnav-bar" aria-label="Разделы блока">
+          <a href="#sec-vocab" class="subnav-pill">1. Vocabulary</a>
+          <a href="#sec-dialogue" class="subnav-pill">2. Listening & Reading</a>
+          <a href="#sec-grammar" class="subnav-pill">3. Grammar (5 шагов)</a>
+          <a href="#sec-quiz" class="subnav-pill">4. Quiz</a>
+          <a href="#sec-speaking" class="subnav-pill">5. Speaking</a>
+        </nav>
+
+        <!-- SECTION 1: VOCABULARY -->
+        <div class="study-section" id="sec-vocab">
+          <div class="study-section-header">
+            <div>
+              <div class="study-sec-tag">Раздел 1 • Словарь и произношение</div>
+              <h2 class="study-sec-title">Vocabulary & Phrases</h2>
+              <p class="study-sec-desc">Нажимай 🔊, чтобы прослушать слово и повторить вслух. Кликни на плашку перевода, чтобы проверить себя.</p>
+            </div>
+            <button type="button" class="btn btn-soft btn-sm" id="toggle-all-vocab-btn" onclick="toggleAllVocab()">
+              👁 Показать все переводы
+            </button>
+          </div>
+          <div class="vocab-grid">
+            ${mod.vocab
+              .map(
+                (v, i) => `
+              <div class="vocab-card">
+                <div class="vocab-top">
+                  <div>
+                    <div class="vocab-en">${escapeHtml(v.en)}</div>
+                    <div class="vocab-cue">${escapeHtml(v.cue)}</div>
+                  </div>
+                  <button type="button" class="audio-btn" title="Слушать произношение" onclick="speakText('${escapeJs(v.en)}', this)">🔊</button>
+                </div>
+                <div class="vocab-ru-box" id="vocab-ru-${i}" data-ru="${escapeHtml(v.ru)}" onclick="toggleSingleVocab(${i})">
+                  Нажми, чтобы увидеть перевод
+                </div>
+              </div>
+            `
+              )
+              .join('')}
+          </div>
+        </div>
+
+        <!-- SECTION 2: LISTENING & READING -->
+        <div class="study-section" id="sec-dialogue">
+          <div class="study-section-header">
+            <div>
+              <div class="study-sec-tag">Раздел 2 • Аудирование и чтение</div>
+              <h2 class="study-sec-title">Listening & Reading: ${escapeHtml(mod.dialogue.title)}</h2>
+              <p class="study-sec-desc">Сначала попробуй послушать диалог без текста, а затем открой текст и проверь понимание.</p>
+            </div>
+          </div>
+
+          <div class="dialogue-toolbar">
+            <div class="dialogue-controls">
+              <button type="button" class="btn btn-primary btn-sm" onclick="playFullDialogue(${mod.id})">▶ Слушать диалог</button>
+              <button type="button" class="btn btn-outline btn-sm" onclick="stopSpeech()">⏹ Стоп</button>
+            </div>
+            <div class="dialogue-controls">
+              <button type="button" class="btn btn-soft btn-sm" id="dlg-text-toggle" onclick="toggleDialogueText()">🎧 Скрыть текст (аудирование)</button>
+              <button type="button" class="btn btn-outline btn-sm" id="dlg-ru-toggle" onclick="toggleDialogueTranslation()">🇷🇺 Показать перевод</button>
+            </div>
+          </div>
+
+          <div class="dialogue-box" id="dialogue-lines-container">
+            <div class="dialogue-hidden-notice hidden" id="dialogue-hidden-banner">
+              🎧 Режим аудирования включён: текст диалога скрыт. Нажми «▶ Слушать диалог» и постарайся понять общий смысл!
+            </div>
+            ${mod.dialogue.lines
+              .map(
+                (line, idx) => `
+              <div class="dialogue-line" id="dlg-line-${idx}">
+                <span class="speaker-tag ${idx % 2 === 1 ? 'sp-b' : ''}">${escapeHtml(line.sp)}</span>
+                <div class="line-content">
+                  <div class="line-en">${escapeHtml(line.en)}</div>
+                  <div class="line-ru hidden">${escapeHtml(line.ru)}</div>
+                </div>
+                <button type="button" class="audio-btn" title="Прослушать реплику" onclick="speakText('${escapeJs(line.en)}', this, ${idx % 2 === 0 ? 1.05 : 0.92})">🔊</button>
+              </div>
+            `
+              )
+              .join('')}
+          </div>
+
+          <div class="comp-title">Проверь понимание диалога:</div>
+          <div class="q-list">
+            ${mod.dialogue.questions
+              .map(
+                (q, qIdx) => `
+              <div class="q-item">
+                <div class="q-prompt">${escapeHtml(q.q)}</div>
+                <div class="mc-options">
+                  ${q.options
+                    .map(
+                      (opt, oIdx) => `
+                    <button type="button" class="mc-btn" onclick="checkMcOption(this, ${oIdx === q.ans}, 'm${mod.id}_dlg_${qIdx}', '${escapeJs(q.exp)}')">
+                      ${escapeHtml(opt)}
+                    </button>
+                  `
+                    )
+                    .join('')}
+                </div>
+                <div class="feedback-msg"></div>
+              </div>
+            `
+              )
+              .join('')}
+          </div>
+        </div>
+
+        <!-- SECTION 3: GRAMMAR (5 PROGRESSIVE STAGES) -->
+        <div class="study-section" id="sec-grammar">
+          <div class="study-section-header">
+            <div>
+              <div class="study-sec-tag">Раздел 3 • Грамматика на повышение самостоятельности</div>
+              <h2 class="study-sec-title">Grammar Practice: 5 шагов</h2>
+              <p class="study-sec-desc">Двигайся от простого выбора ответа к самостоятельному переводу предложений.</p>
+            </div>
+          </div>
+
+          <!-- Collapsible Grammar Cheat Sheet -->
+          <div class="grammar-rule-box">
+            <div class="grammar-rule-header" onclick="toggleGrammarRule()">
+              <span>📖 ${escapeHtml(mod.grammarRuleTitle)}</span>
+              <span id="rule-chevron">Свернуть ▲</span>
+            </div>
+            <div class="grammar-rule-body" id="grammar-rule-body">
+              ${mod.grammarRuleHtml}
+            </div>
+          </div>
+
+          <!-- Stage 1 -->
+          <div class="stage-block">
+            <div class="stage-header">
+              <span class="stage-pill">Ступень 1 из 5</span>
+              <h3 class="stage-title">Выбери правильный вариант</h3>
+              <p class="stage-subtitle">Освежаем правило: выбери подходящую форму из предложенных.</p>
+            </div>
+            <div class="q-list">
+              ${mod.grammar.stage1
+                .map(
+                  (item, idx) => `
+                <div class="q-item">
+                  <div class="q-prompt">${idx + 1}. ${escapeHtml(item.q)}</div>
+                  <div class="mc-options">
+                    ${item.options
+                      .map(
+                        (opt) => `
+                      <button type="button" class="mc-btn" onclick="checkMcOption(this, ${opt === item.ans}, 'm${mod.id}_g1_${idx}', '${escapeJs(item.exp)}')">
+                        ${escapeHtml(opt)}
+                      </button>
+                    `
+                      )
+                      .join('')}
+                  </div>
+                  <div class="feedback-msg"></div>
+                </div>
+              `
+                )
+                .join('')}
+            </div>
+          </div>
+
+          <!-- Stage 2 -->
+          <div class="stage-block">
+            <div class="stage-header">
+              <span class="stage-pill">Ступень 2 из 5</span>
+              <h3 class="stage-title">Впиши форму с подсказкой</h3>
+              <p class="stage-subtitle">Поставь слово из скобок в правильную форму.</p>
+            </div>
+            <div class="q-list">
+              ${mod.grammar.stage2
+                .map(
+                  (item, idx) => `
+                <div class="q-item">
+                  <div class="q-prompt">${idx + 1}. ${escapeHtml(item.prompt)} <span class="cue-badge">(${escapeHtml(item.cue)})</span></div>
+                  <div class="input-row">
+                    <input type="text" class="text-input" id="g2-in-${idx}" placeholder="Впиши форму..." onkeydown="if(event.key==='Enter') checkTextStage(${mod.id}, 2, ${idx})" />
+                    <button type="button" class="btn btn-primary btn-sm" onclick="checkTextStage(${mod.id}, 2, ${idx})">Проверить</button>
+                    <button type="button" class="btn btn-outline btn-sm" onclick="revealTextHint(${mod.id}, 2, ${idx})">Подсказка</button>
+                  </div>
+                  <div class="feedback-msg" id="g2-fb-${idx}"></div>
+                </div>
+              `
+                )
+                .join('')}
+            </div>
+          </div>
+
+          <!-- Stage 3 -->
+          <div class="stage-block">
+            <div class="stage-header">
+              <span class="stage-pill">Ступень 3 из 5</span>
+              <h3 class="stage-title">Впиши сам без подсказок</h3>
+              <p class="stage-subtitle">Опирайся на смысл и контекст предложения, чтобы заполнить пропуск.</p>
+            </div>
+            <div class="q-list">
+              ${mod.grammar.stage3
+                .map(
+                  (item, idx) => `
+                <div class="q-item">
+                  <div class="q-prompt">${idx + 1}. ${escapeHtml(item.prompt)}</div>
+                  <div class="input-row">
+                    <input type="text" class="text-input" id="g3-in-${idx}" placeholder="Впиши слово..." onkeydown="if(event.key==='Enter') checkTextStage(${mod.id}, 3, ${idx})" />
+                    <button type="button" class="btn btn-primary btn-sm" onclick="checkTextStage(${mod.id}, 3, ${idx})">Проверить</button>
+                    <button type="button" class="btn btn-outline btn-sm" onclick="revealTextHint(${mod.id}, 3, ${idx})">Ответ</button>
+                  </div>
+                  <div class="feedback-msg" id="g3-fb-${idx}"></div>
+                </div>
+              `
+                )
+                .join('')}
+            </div>
+          </div>
+
+          <!-- Stage 4 -->
+          <div class="stage-block">
+            <div class="stage-header">
+              <span class="stage-pill">Ступень 4 из 5</span>
+              <h3 class="stage-title">Составь предложение из слов</h3>
+              <p class="stage-subtitle">Нажимай на плашки со словами по порядку, чтобы собрать правильное предложение.</p>
+            </div>
+            <div class="q-list">
+              ${mod.grammar.stage4
+                .map((item, idx) => {
+                  const shuffled = getDeterministicShuffle(item.words, mod.id * 10 + idx);
+                  builderStates[idx] = { pool: shuffled, selected: [] };
+                  return `
+                  <div class="q-item">
+                    <div class="q-prompt">Предложение ${idx + 1}:</div>
+                    <div class="builder-answer-zone" id="b4-ans-${idx}">
+                      <span style="color: var(--brown-latte); font-size: 0.84rem;">Нажимай на слова ниже...</span>
+                    </div>
+                    <div class="builder-pool" id="b4-pool-${idx}">
+                      ${shuffled
+                        .map(
+                          (w, wIdx) => `
+                        <button type="button" class="word-tile" id="b4-tile-${idx}-${wIdx}" onclick="addBuilderWord(${idx}, ${wIdx})">
+                          ${escapeHtml(w)}
+                        </button>
+                      `
+                        )
+                        .join('')}
+                    </div>
+                    <div class="input-row">
+                      <button type="button" class="btn btn-primary btn-sm" onclick="checkBuilder(${mod.id}, ${idx})">Проверить</button>
+                      <button type="button" class="btn btn-outline btn-sm" onclick="resetBuilder(${idx})">Очистить</button>
+                    </div>
+                    <div class="feedback-msg" id="b4-fb-${idx}"></div>
+                  </div>
+                `;
+                })
+                .join('')}
+            </div>
+          </div>
+
+          <!-- Stage 5 -->
+          <div class="stage-block">
+            <div class="stage-header">
+              <span class="stage-pill">Ступень 5 из 5</span>
+              <h3 class="stage-title">Переведи предложение на английский</h3>
+              <p class="stage-subtitle">Максимальная самостоятельность! Если нужно, открой опорные слова.</p>
+            </div>
+            <div class="q-list">
+              ${mod.grammar.stage5
+                .map(
+                  (item, idx) => `
+                <div class="q-item">
+                  <div class="q-prompt">${idx + 1}. «${escapeHtml(item.ru)}»</div>
+                  <div class="hidden" id="g5-cue-${idx}" style="margin-bottom: 8px;">
+                    <span class="cue-badge">💡 Опорные слова: ${escapeHtml(item.cue)}</span>
+                  </div>
+                  <div class="input-row">
+                    <input type="text" class="text-input" id="g5-in-${idx}" placeholder="Напиши перевод на английском..." onkeydown="if(event.key==='Enter') checkTranslation(${mod.id}, ${idx})" />
+                    <button type="button" class="btn btn-primary btn-sm" onclick="checkTranslation(${mod.id}, ${idx})">Проверить</button>
+                    <button type="button" class="btn btn-soft btn-sm" onclick="document.getElementById('g5-cue-${idx}').classList.toggle('hidden')">💡 Подсказка</button>
+                    <button type="button" class="btn btn-outline btn-sm" onclick="revealTranslation(${mod.id}, ${idx})">Показать ответ</button>
+                  </div>
+                  <div class="feedback-msg" id="g5-fb-${idx}"></div>
+                </div>
+              `
+                )
+                .join('')}
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 4: MINI-QUIZ -->
+        <div class="study-section" id="sec-quiz">
+          <div class="study-section-header">
+            <div>
+              <div class="study-sec-tag">Раздел 4 • Итоговая проверка блока</div>
+              <h2 class="study-sec-title">Quick Check Quiz</h2>
+              <p class="study-sec-desc">5 смешанных вопросов на грамматику, лексику и разговорные фразы этого раздела.</p>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span class="mod-num-badge" id="quiz-score-badge">Результат: 0 / ${mod.quiz.length}</span>
+              <button type="button" class="btn btn-outline btn-sm" onclick="resetQuiz(${mod.id})">Пройти заново</button>
+            </div>
+          </div>
+
+          <div class="q-list" id="quiz-q-list">
+            ${mod.quiz
+              .map(
+                (q, qIdx) => `
+              <div class="q-item">
+                <div class="q-prompt">${qIdx + 1}. ${escapeHtml(q.q)}</div>
+                <div class="mc-options">
+                  ${q.options
+                    .map(
+                      (opt, oIdx) => `
+                    <button type="button" class="mc-btn" onclick="checkQuizOption(this, ${oIdx === q.ans}, ${mod.id}, ${qIdx}, '${escapeJs(q.exp)}')">
+                      ${escapeHtml(opt)}
+                    </button>
+                  `
+                    )
+                    .join('')}
+                </div>
+                <div class="feedback-msg"></div>
+              </div>
+            `
+              )
+              .join('')}
+          </div>
+        </div>
+
+        <!-- SECTION 5: SPEAKING CORNER -->
+        <div class="study-section" id="sec-speaking">
+          <div class="study-section-header">
+            <div>
+              <div class="study-sec-tag">Раздел 5 • Разговорная практика</div>
+              <h2 class="study-sec-title">Speaking Corner (по желанию)</h2>
+            </div>
+          </div>
+
+          <div class="speaking-callout">
+            💬 Если хочешь потренировать Speaking: прочитай вопросы вслух, прослушай их произношение и попробуй ответить своими словами (можно записать голосовое сообщение преподавателю!).
+          </div>
+
+          <div class="speaking-q-list">
+            ${mod.speaking.questions
+              .map(
+                (sq) => `
+              <div class="speaking-q-card">
+                <div>
+                  <div class="speaking-q-en">${escapeHtml(sq.en)}</div>
+                  <div class="speaking-q-ru">${escapeHtml(sq.ru)}</div>
+                </div>
+                <button type="button" class="audio-btn" title="Прослушать вопрос" onclick="speakText('${escapeJs(sq.en)}', this)">🔊</button>
+              </div>
+            `
+              )
+              .join('')}
+          </div>
+
+          <div class="templates-box">
+            <div class="grammar-rule-header" onclick="toggleSpeakingTemplates()">
+              <span>📝 Шаблоны и фразы-помощники для ответа</span>
+              <span id="tpl-chevron">Развернуть ▼</span>
+            </div>
+            <div class="hidden" id="speaking-templates-body" style="margin-top: 12px;">
+              ${mod.speaking.templates
+                .map(
+                  (tpl) => `
+                <div class="template-item">
+                  <div class="template-en">${escapeHtml(tpl.en)}</div>
+                  <div class="template-ru">${escapeHtml(tpl.ru)}</div>
+                </div>
+              `
+                )
+                .join('')}
+            </div>
+          </div>
+        </div>
+      `;
+
+      view.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function escapeJs(str) {
+      return String(str).replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+    }
+
+    // =========================================================================
+    // 6. INTERACTIVE HANDLERS INSIDE MODULES
+    // =========================================================================
+    let allVocabRevealed = false;
+    function toggleSingleVocab(idx) {
+      const box = document.getElementById(`vocab-ru-${idx}`);
+      if (!box) return;
+      const isRev = box.classList.toggle('revealed');
+      box.textContent = isRev ? box.dataset.ru : 'Нажми, чтобы увидеть перевод';
+    }
+
+    function toggleAllVocab() {
+      allVocabRevealed = !allVocabRevealed;
+      const boxes = document.querySelectorAll('.vocab-ru-box');
+      boxes.forEach((box) => {
+        box.classList.toggle('revealed', allVocabRevealed);
+        box.textContent = allVocabRevealed ? box.dataset.ru : 'Нажми, чтобы увидеть перевод';
+      });
+      const btn = document.getElementById('toggle-all-vocab-btn');
+      if (btn) btn.textContent = allVocabRevealed ? '🙈 Скрыть переводы' : '👁 Показать все переводы';
+    }
+
+    let dialogueTextHidden = false;
+    function toggleDialogueText() {
+      dialogueTextHidden = !dialogueTextHidden;
+      const banner = document.getElementById('dialogue-hidden-banner');
+      const lines = document.querySelectorAll('.dialogue-line');
+      const btn = document.getElementById('dlg-text-toggle');
+
+      if (banner) banner.classList.toggle('hidden', !dialogueTextHidden);
+      lines.forEach((l) => l.classList.toggle('hidden', dialogueTextHidden));
+      if (btn) {
+        btn.textContent = dialogueTextHidden ? '📖 Показать текст диалога' : '🎧 Скрыть текст (аудирование)';
+      }
+    }
+
+    let dialogueRuShown = false;
+    function toggleDialogueTranslation() {
+      dialogueRuShown = !dialogueRuShown;
+      document.querySelectorAll('.line-ru').forEach((el) => el.classList.toggle('hidden', !dialogueRuShown));
+      const btn = document.getElementById('dlg-ru-toggle');
+      if (btn) btn.textContent = dialogueRuShown ? '🇷🇺 Скрыть перевод' : '🇷🇺 Показать перевод';
+    }
+
+    function toggleGrammarRule() {
+      const body = document.getElementById('grammar-rule-body');
+      const chev = document.getElementById('rule-chevron');
+      const isHidden = body.classList.toggle('hidden');
+      chev.textContent = isHidden ? 'Развернуть ▼' : 'Свернуть ▲';
+    }
+
+    function toggleSpeakingTemplates() {
+      const body = document.getElementById('speaking-templates-body');
+      const chev = document.getElementById('tpl-chevron');
+      const isHidden = body.classList.toggle('hidden');
+      chev.textContent = isHidden ? 'Развернуть ▼' : 'Свернуть ▲';
+    }
+
+    function checkMcOption(btnEl, isCorrect, taskKey, explanation) {
+      const qItem = btnEl.closest('.q-item');
+      const allBtns = qItem.querySelectorAll('.mc-btn');
+      const fb = qItem.querySelector('.feedback-msg');
+
+      allBtns.forEach((b) => b.classList.remove('selected-correct', 'selected-wrong'));
+
+      if (isCorrect) {
+        btnEl.classList.add('selected-correct');
+        fb.className = 'feedback-msg show ok';
+        fb.textContent = `✓ Верно! ${explanation}`;
+        markTaskComplete(taskKey);
+      } else {
+        btnEl.classList.add('selected-wrong');
+        fb.className = 'feedback-msg show err';
+        fb.textContent = `✗ Почти! Попробуй другой вариант. Подсказка: ${explanation}`;
+      }
+    }
+
+    function checkTextStage(modId, stageNum, idx) {
+      const mod = MODULES.find((m) => m.id === modId);
+      const item = stageNum === 2 ? mod.grammar.stage2[idx] : mod.grammar.stage3[idx];
+      const inputEl = document.getElementById(`g${stageNum}-in-${idx}`);
+      const fbEl = document.getElementById(`g${stageNum}-fb-${idx}`);
+
+      if (isCorrectAnswer(inputEl.value, item.ans)) {
+        inputEl.classList.remove('input-err');
+        inputEl.classList.add('input-ok');
+        fbEl.className = 'feedback-msg show ok';
+        fbEl.textContent = `✓ Отлично! Правильный ответ: ${item.hint}`;
+        markTaskComplete(`m${modId}_g${stageNum}_${idx}`);
+      } else {
+        inputEl.classList.remove('input-ok');
+        inputEl.classList.add('input-err');
+        fbEl.className = 'feedback-msg show err';
+        fbEl.textContent = '✗ Проверь форму глагола или порядок слов и попробуй ещё раз.';
+      }
+    }
+
+    function revealTextHint(modId, stageNum, idx) {
+      const mod = MODULES.find((m) => m.id === modId);
+      const item = stageNum === 2 ? mod.grammar.stage2[idx] : mod.grammar.stage3[idx];
+      const fbEl = document.getElementById(`g${stageNum}-fb-${idx}`);
+      fbEl.className = 'feedback-msg show ok';
+      fbEl.textContent = `💡 Правильный ответ: ${item.hint}`;
+    }
+
+    // Stage 4: Word Tile Sentence Builder
+    function getDeterministicShuffle(words, seed) {
+      const arr = [...words];
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = (seed * 7 + i * 13) % (i + 1);
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      if (arr.join(' ') === words.join(' ') && arr.length > 1) {
+        [arr[0], arr[1]] = [arr[1], arr[0]];
+      }
+      return arr;
+    }
+
+    function renderBuilder(idx) {
+      const state = builderStates[idx];
+      const ansZone = document.getElementById(`b4-ans-${idx}`);
+
+      if (state.selected.length === 0) {
+        ansZone.innerHTML = '<span style="color: var(--brown-latte); font-size: 0.84rem;">Нажимай на слова ниже...</span>';
+      } else {
+        ansZone.innerHTML = state.selected
+          .map(
+            (poolIdx, pos) => `
+          <button type="button" class="word-tile in-answer" onclick="removeBuilderWord(${idx}, ${pos})">
+            ${escapeHtml(state.pool[poolIdx])}
+          </button>
+        `
+          )
+          .join('');
+      }
+
+      state.pool.forEach((_, pIdx) => {
+        const tile = document.getElementById(`b4-tile-${idx}-${pIdx}`);
+        if (tile) tile.classList.toggle('used', state.selected.includes(pIdx));
+      });
+    }
+
+    function addBuilderWord(idx, poolIdx) {
+      const state = builderStates[idx];
+      if (!state.selected.includes(poolIdx)) {
+        state.selected.push(poolIdx);
+        renderBuilder(idx);
+      }
+    }
+
+    function removeBuilderWord(idx, pos) {
+      const state = builderStates[idx];
+      state.selected.splice(pos, 1);
+      renderBuilder(idx);
+    }
+
+    function resetBuilder(idx) {
+      builderStates[idx].selected = [];
+      renderBuilder(idx);
+      const fb = document.getElementById(`b4-fb-${idx}`);
+      if (fb) fb.className = 'feedback-msg';
+    }
+
+    function checkBuilder(modId, idx) {
+      const mod = MODULES.find((m) => m.id === modId);
+      const item = mod.grammar.stage4[idx];
+      const state = builderStates[idx];
+      const built = state.selected.map((pIdx) => state.pool[pIdx]).join(' ');
+      const fb = document.getElementById(`b4-fb-${idx}`);
+
+      if (isCorrectAnswer(built, [item.ans])) {
+        fb.className = 'feedback-msg show ok';
+        fb.textContent = `✓ Верно! «${item.ans}»`;
+        markTaskComplete(`m${modId}_g4_${idx}`);
+      } else {
+        fb.className = 'feedback-msg show err';
+        fb.textContent = '✗ Порядок слов пока не совпадает. Нажми на слово в рамке, чтобы убрать его, и попробуй снова.';
+      }
+    }
+
+    // Stage 5: Translation
+    function checkTranslation(modId, idx) {
+      const mod = MODULES.find((m) => m.id === modId);
+      const item = mod.grammar.stage5[idx];
+      const inputEl = document.getElementById(`g5-in-${idx}`);
+      const fbEl = document.getElementById(`g5-fb-${idx}`);
+
+      if (isCorrectAnswer(inputEl.value, item.ans)) {
+        inputEl.classList.remove('input-err');
+        inputEl.classList.add('input-ok');
+        fbEl.className = 'feedback-msg show ok';
+        fbEl.textContent = `✓ Превосходно! Образец: ${item.model}`;
+        markTaskComplete(`m${modId}_g5_${idx}`);
+      } else {
+        inputEl.classList.remove('input-ok');
+        inputEl.classList.add('input-err');
+        fbEl.className = 'feedback-msg show err';
+        fbEl.textContent = '✗ Есть небольшая неточность. Проверь артикли, глагол или порядок слов (можно открыть подсказку).';
+      }
+    }
+
+    function revealTranslation(modId, idx) {
+      const mod = MODULES.find((m) => m.id === modId);
+      const item = mod.grammar.stage5[idx];
+      const fbEl = document.getElementById(`g5-fb-${idx}`);
+      fbEl.className = 'feedback-msg show ok';
+      fbEl.textContent = `💡 Образец перевода: ${item.model}`;
+    }
+
+    // Section 4: Quiz
+    let quizScores = {};
+    function checkQuizOption(btnEl, isCorrect, modId, qIdx, explanation) {
+      const qItem = btnEl.closest('.q-item');
+      const allBtns = qItem.querySelectorAll('.mc-btn');
+      const fb = qItem.querySelector('.feedback-msg');
+
+      allBtns.forEach((b) => b.classList.remove('selected-correct', 'selected-wrong'));
+      if (!quizScores[modId]) quizScores[modId] = {};
+
+      if (isCorrect) {
+        btnEl.classList.add('selected-correct');
+        fb.className = 'feedback-msg show ok';
+        fb.textContent = `✓ Правильно! ${explanation}`;
+        quizScores[modId][qIdx] = true;
+        markTaskComplete(`m${modId}_quiz_${qIdx}`);
+      } else {
+        btnEl.classList.add('selected-wrong');
+        fb.className = 'feedback-msg show err';
+        fb.textContent = `✗ Не совсем так. ${explanation}`;
+        quizScores[modId][qIdx] = false;
+      }
+
+      const mod = MODULES.find((m) => m.id === modId);
+      const score = Object.values(quizScores[modId]).filter(Boolean).length;
+      const badge = document.getElementById('quiz-score-badge');
+      if (badge) badge.textContent = `Результат: ${score} / ${mod.quiz.length}`;
+    }
+
+    function resetQuiz(modId) {
+      quizScores[modId] = {};
+      const container = document.getElementById('quiz-q-list');
+      if (!container) return;
+      container.querySelectorAll('.mc-btn').forEach((b) => b.classList.remove('selected-correct', 'selected-wrong'));
+      container.querySelectorAll('.feedback-msg').forEach((f) => (f.className = 'feedback-msg'));
+      const mod = MODULES.find((m) => m.id === modId);
+      const badge = document.getElementById('quiz-score-badge');
+      if (badge && mod) badge.textContent = `Результат: 0 / ${mod.quiz.length}`;
+    }
+
+    // Initialize Application
+    window.addEventListener('DOMContentLoaded', () => {
+      loadProgress();
+      renderMainMenu();
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.getVoices();
+      }
+    });
+  </script>
+</body>
+</html>
